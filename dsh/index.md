@@ -1,6 +1,6 @@
 # DeepSeek Harness：一句话，把 DSH 配好
 
-证据级别：实测。一键包 DeepSeekHarness v1.1.66 于 2026-12-04 在维护者本机走通（计划 → 国内镜像克隆 → init → brain.py check 0 错）；宿主 DeepSeek Harness 0.2.2-rc.1（Developer Preview）上的开场汇报于 2026-11-06 走通，DSH 现已出 0.2.3 预览版，宿主侧待复验。Windows、macOS、Linux。
+证据级别：实测。2026-12-04 在维护者本机、DeepSeek Harness 0.2.2-rc.5（Developer Preview，官方下载页当日供应的版本）上整条走通：贴那句话 → 计划 → 国内镜像克隆 → init → brain.py check 0 错 → 装官方插件 → 新窗口第一句汇报上次做到哪；一键包 DeepSeekHarness v1.1.68。Windows、macOS、Linux。
 
 你只做两件事：粘贴、点头。其余全自动——装环境先问你，放好全套，问几个问题认识你。软件只从官方源装；默认本机模式，什么都不上传。
 
@@ -29,7 +29,7 @@ Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统
 
 ## 03 验收时刻
 
-关掉这个窗口，重开一个，把这个文件夹选成工作区，什么都不说；它第一句应该是汇报上次做到哪。看到了，就是装好了。没看到，就把屏幕上的内容贴给你的 DSH。再贴一张截图问它「这是什么」，它答得出，就是模型配好了。
+关掉这个窗口，重开一个，把这个文件夹选成工作区，贴一句「进我的记忆体目录，看看上次到哪了。」；它的第一句应该是汇报上次做到哪。看到了，就是装好了。没看到，就把屏幕上的内容贴给你的 DSH。再贴一张截图问它「这是什么」，它答得出，就是模型配好了。
 
 ## 04 第一件事
 
@@ -45,8 +45,7 @@ Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统
 
 ## 05 更新与每个新窗口
 
-- 把那个文件夹选为 DSH 工作区，开场自动汇报进度，零句话；
-- 或一句话：`进我的记忆体目录，看看上次到哪了。`
+- 把那个文件夹选为 DSH 工作区，贴一句：`进我的记忆体目录，看看上次到哪了。`它先汇报上次做到哪，再接着干；
 - 更新引擎只认这句，它永远不碰你的记忆文件：`把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆`
 
 ## 06 卸载
@@ -75,13 +74,13 @@ Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统
 
 发图片它说看不了？设置 → 模型 → 切到 deepseek-flash。flash 原生能读图，不用装任何插件。
 
-装不上？这页在 DeepSeek Harness 0.2.2-rc.1 上验证，DSH 还是 Developer Preview，官方说可能有破坏性变更。把屏幕上的内容原样贴给你的 DSH，让它去读官方文档再告诉你下一步。
+装不上？这页在 DeepSeek Harness 0.2.2-rc.5 上验证，DSH 还是 Developer Preview，官方说可能有破坏性变更。把屏幕上的内容原样贴给你的 DSH，让它去读官方文档再告诉你下一步。
 
 ## 10 证据与版本
 
-- 证据级别：实测 · 一键包 2026-12-04 本机走通 · 宿主开场汇报 2026-11-06 走通
-- 宿主版本：DeepSeek Harness 0.2.2-rc.1（2026-11-06 验证；0.2.3 预览版待复验）
-- 一键包版本：DeepSeekHarness v1.1.66 · DOI 10.5281/zenodo.23998664
+- 证据级别：实测 · 2026-12-04 本机整条走通（一键包与宿主开场汇报）
+- 宿主版本：DeepSeek Harness 0.2.2-rc.5（2026-12-04 验证，官方下载页当日供应的版本）
+- 一键包版本：DeepSeekHarness v1.1.68 · DOI 10.5281/zenodo.24814837
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness
 - 国内镜像：https://gitee.com/monetize/DeepSeekHarness
 - 本页源：https://github.com/ilang-ai/ilang-guide

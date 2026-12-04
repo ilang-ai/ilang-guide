@@ -6,7 +6,7 @@ iLang 是什么见 https://ilang.ai/llms.txt （中文 https://ilang.cn/llms.txt
 
 ## 宿主页
 
-- [DeepSeek Harness](https://ilang.guide/dsh/)：一句话满配——记忆体、新手教程、一键安装、技能库；装前先问、只走官方源、默认本机模式。证据级别：实测 2026-12-04（一键包 v1.1.66 本机走通；宿主 DSH 0.2.2-rc.1 于 2026-11-06 验证）。Markdown：https://ilang.guide/dsh/index.md ；Agent 孪生：https://ilang.guide/dsh.ilang.md
+- [DeepSeek Harness](https://ilang.guide/dsh/)：一句话满配——记忆体、新手教程、一键安装、技能库；装前先问、只走官方源、默认本机模式。证据级别：实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通）。Markdown：https://ilang.guide/dsh/index.md ；Agent 孪生：https://ilang.guide/dsh.ilang.md
 
 ## Agent 怎么用本站
 

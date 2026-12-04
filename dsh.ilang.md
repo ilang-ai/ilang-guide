@@ -1,12 +1,12 @@
 ::ILANG::v5.0::ENGINEERING_BOOK
 [TYPE:engineering_book]
 [ID:ILANG-GUIDE-DSH]
-[VERSION:1.0]
+[VERSION:1.1]
 [DATE:2026-12-04]
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@DSH_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/dsh/, twin:https://ilang.guide/dsh.ilang.md, host:DeepSeek_Harness, verified_on:DSH_0.2.2-rc.1_with_DeepSeekHarness_v1.1.66, evidence:kit_tested_by_maintainers_2026-12-04_host_tested_2026-11-06}
+::STATE{@PAGE, url:https://ilang.guide/dsh/, twin:https://ilang.guide/dsh.ilang.md, host:DeepSeek_Harness, verified_on:DSH_0.2.2-rc.5_with_DeepSeekHarness_v1.1.68, evidence:kit_and_host_walked_end_to_end_by_maintainers_2026-12-04}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, bootstrap_windows:bootstrap.ps1, bootstrap_unix:bootstrap.sh, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}
 
@@ -36,7 +36,7 @@
   [STEP] 3 任何一步失败即停，把失败行原文给用户，不报完成
   [STEP] 4 目标目录已存在但不是完整安装时脚本会停下，这时请用户换一个目录，不覆盖
 ::MODULE{S3_VERIFY|title:验收时刻}
-  [STEP] 1 告诉用户：关掉这个窗口，重开一个，把目标目录选为工作区，什么都不说；它第一句应该汇报上次做到哪；看到了就是装好了
+  [STEP] 1 告诉用户：关掉这个窗口，重开一个，把目标目录选为工作区，贴一句「进我的记忆体目录，看看上次到哪了。」；它的第一句应该汇报上次做到哪；看到了就是装好了
   [STEP] 2 用户说没看到，就请用户把屏幕上的内容贴回来，按内容处理，不猜原因
 ::MODULE{S4_FIRST_THING|title:第一件事}
   [STEP] 1 让用户贴起手式第 1 句：先去读 https://runtime.ilang.app/ilang-latest.md（国内打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我

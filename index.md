@@ -10,13 +10,13 @@ iLang 官方指导站：怎么在你的 Agent 上用 iLang。一个宿主一页�
 - Agent 取的孪生：https://ilang.guide/dsh.ilang.md
 - 对 DSH 说一句：`按 ilang.guide/dsh 把我配好`
 
-验收时刻：关掉窗口，重开一个，把那个文件夹选为工作区，什么都不说；它第一句应该汇报上次做到哪。看到了，就是装好了。
+验收时刻：关掉窗口，重开一个，把那个文件夹选为工作区，贴一句「进我的记忆体目录，看看上次到哪了。」；它的第一句应该汇报上次做到哪。看到了，就是装好了。
 
 ## 宿主
 
 | 宿主 | 证据级别 | 页面 |
 |---|---|---|
-| DeepSeek Harness | 实测 2026-12-04（一键包 v1.1.66 本机走通；宿主 DSH 0.2.2-rc.1 于 2026-11-06 验证） | https://ilang.guide/dsh/ |
+| DeepSeek Harness | 实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通） | https://ilang.guide/dsh/ |
 | Claude Code | 待实测 | — |
 | Codex | 待实测 | — |
 | Gemini CLI | 待实测 | — |
