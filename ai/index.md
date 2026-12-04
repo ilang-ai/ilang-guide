@@ -1,6 +1,6 @@
 # ilang.guide 给 Agent 的入口
 
-来源：https://ilang.guide/ai/（本页）。更新 2026-11-06。
+来源：https://ilang.guide/ai/（本页）。更新 2026-12-04。
 
 ## 这是什么
 

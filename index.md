@@ -16,7 +16,7 @@ iLang 官方指导站：怎么在你的 Agent 上用 iLang。一个宿主一页�
 
 | 宿主 | 证据级别 | 页面 |
 |---|---|---|
-| DeepSeek Harness | 实测 2026-11-06（DSH 0.2.2-rc.1，一键包 v1.0.29） | https://ilang.guide/dsh/ |
+| DeepSeek Harness | 实测 2026-12-04（一键包 v1.1.66 本机走通；宿主 DSH 0.2.2-rc.1 于 2026-11-06 验证） | https://ilang.guide/dsh/ |
 | Claude Code | 待实测 | — |
 | Codex | 待实测 | — |
 | Gemini CLI | 待实测 | — |

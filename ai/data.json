@@ -1,7 +1,7 @@
 {
   "site": "https://ilang.guide",
   "mirror": "https://ilang.cn/guide",
-  "updated": "2026-11-06",
+  "updated": "2026-12-04",
   "language": "zh",
   "evidence_levels": {
     "tested_by_maintainers": "实测：维护者在真机上走通并记下日期",
@@ -14,12 +14,14 @@
       "name": "DeepSeek Harness",
       "aliases": ["DSH", "deepseek-harness", "DeepSeekHarness"],
       "evidence_level": "tested_by_maintainers",
-      "evidence_date": "2026-11-06",
+      "evidence_date": "2026-12-04",
       "host_version": "0.2.2-rc.1",
+      "host_verified_on": "2026-11-06",
       "platforms": ["windows", "macos", "linux"],
       "kit": {
         "name": "DeepSeekHarness",
-        "version": "1.0.29",
+        "version": "1.1.66",
+        "verified_on": "2026-12-04",
         "repo": "https://github.com/adsorgcn/DeepSeekHarness",
         "mirror": "https://gitee.com/monetize/DeepSeekHarness",
         "doi": "10.5281/zenodo.23998664"

@@ -2,11 +2,11 @@
 [TYPE:engineering_book]
 [ID:ILANG-GUIDE-DSH]
 [VERSION:1.0]
-[DATE:2026-11-06]
+[DATE:2026-12-04]
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@DSH_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/dsh/, twin:https://ilang.guide/dsh.ilang.md, host:DeepSeek_Harness, verified_on:DSH_0.2.2-rc.1_with_DeepSeekHarness_v1.0.29, evidence:tested_by_maintainers_2026-11-06}
+::STATE{@PAGE, url:https://ilang.guide/dsh/, twin:https://ilang.guide/dsh.ilang.md, host:DeepSeek_Harness, verified_on:DSH_0.2.2-rc.1_with_DeepSeekHarness_v1.1.66, evidence:kit_tested_by_maintainers_2026-12-04_host_tested_2026-11-06}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, bootstrap_windows:bootstrap.ps1, bootstrap_unix:bootstrap.sh, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}
 

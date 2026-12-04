@@ -1,6 +1,6 @@
 # DeepSeek Harness：一句话，把 DSH 配好
 
-证据级别：实测 2026-11-06（维护者真机走通）。宿主版本 DeepSeek Harness 0.2.2-rc.1（Developer Preview）。一键包 DeepSeekHarness v1.0.29。Windows、macOS、Linux。
+证据级别：实测。一键包 DeepSeekHarness v1.1.66 于 2026-12-04 在维护者本机走通（计划 → 国内镜像克隆 → init → brain.py check 0 错）；宿主 DeepSeek Harness 0.2.2-rc.1（Developer Preview）上的开场汇报于 2026-11-06 走通，DSH 现已出 0.2.3 预览版，宿主侧待复验。Windows、macOS、Linux。
 
 你只做两件事：粘贴、点头。其余全自动——装环境先问你，放好全套，问几个问题认识你。软件只从官方源装；默认本机模式，什么都不上传。
 
@@ -79,9 +79,9 @@ Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统
 
 ## 10 证据与版本
 
-- 证据级别：实测 · 2026-11-06 · 维护者真机走通
-- 宿主版本：DeepSeek Harness 0.2.2-rc.1
-- 一键包版本：DeepSeekHarness v1.0.29 · DOI 10.5281/zenodo.23998664
+- 证据级别：实测 · 一键包 2026-12-04 本机走通 · 宿主开场汇报 2026-11-06 走通
+- 宿主版本：DeepSeek Harness 0.2.2-rc.1（2026-11-06 验证；0.2.3 预览版待复验）
+- 一键包版本：DeepSeekHarness v1.1.66 · DOI 10.5281/zenodo.23998664
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness
 - 国内镜像：https://gitee.com/monetize/DeepSeekHarness
 - 本页源：https://github.com/ilang-ai/ilang-guide
