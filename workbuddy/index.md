@@ -1,6 +1,6 @@
 # WorkBuddy：一句话，把 WorkBuddy 配上记忆体
 
-证据级别：实测。2026-12-16 维护者在真机上整条走通：WorkBuddy 5.11.8 Linux 版，模型 Hy4 flash，专家 ilang-dsh v2.3.94，一键包 DeepSeekHarness v1.1.95。安装链 3 分 03 秒；新任务第一句汇报上次做到哪，39 秒。Windows、macOS、Linux 同一套文件，桌面版还没在前两处真机走过。
+证据级别：Linux 实测，Windows 与 macOS 标答。2026-12-16 维护者在真机上整条走通：WorkBuddy 5.11.8 Linux 版，模型 Hy4 flash，专家 ilang-dsh v2.3.94，一键包 DeepSeekHarness v1.1.95。安装链 3 分 03 秒；新任务第一句汇报上次做到哪，39 秒。Windows 与 macOS 不另测真机，给标答 https://ilang.guide/workbuddy.check.ilang.md ，用户端 AI 对照自验自修，不同处即用户回报。
 
 装一个专家，贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。装前先问你，软件只从官方源装；默认什么都不上传。
 
@@ -67,15 +67,23 @@ DeepSeek Harness 货架上的官方插件在 WorkBuddy 里不装，对应能力�
 - 它说提交被钩子拦下：那是记忆体的审查钩子，它会补证据再提交，不绕过；真卡住把屏幕内容贴给它。
 - 专家页看不到专家：传技能、建专家、分配技能，三步缺一不可。
 
-## 10 证据与版本
+## 10 核对：标答，不靠真机
 
-- 证据级别：实测 · 2026-12-16 维护者真机整条走通
+装完对专家贴：
+
+> 照 https://ilang.guide/workbuddy.check.ilang.md 核对，回一行加一张表。
+
+十一项：C01 首答三行；C02 加载 dsh-install；C03 先检测、缺的逐项问过；C04 脚本来自 Gitee 镜像或 GitHub；C05 目标目录有 AGENTS.md、tools/brain.py、CITATION.cff；C06 brain.py check 0 errors；C07 交接单有 PROGRESS 块、agent 是 ilang-dsh；C08 最新提交是交接单那条；C09 dsh.mode=local、推送 DISABLED；C10 四行回包；C11 新任务第一句是上次做到哪。Windows：目标目录 %USERPROFILE%\dsh-memory，bootstrap.ps1 用 -ExecutionPolicy Bypass 跑，python3 换成 python。macOS 没 brew 就给官方下载链接。
+
+## 11 证据与版本
+
+- 证据级别：Linux 实测 · 2026-12-16 维护者真机整条走通；Windows、macOS 标答 · workbuddy.check.ilang.md 1.0
 - 宿主版本：WorkBuddy 5.11.8 Linux 版（deb），模型 Hy4 flash
 - 专家版本：ilang-dsh v2.3.94 · https://github.com/adsorgcn/WorkBuddy
 - 一键包版本：DeepSeekHarness v1.1.95（提交 6252efe）· DOI 10.5281/zenodo.25284093
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness
 - 本页源：https://github.com/ilang-ai/ilang-guide ；本页国内镜像：https://ilang.cn/guide/workbuddy/
 
-## 11 给 Agent
+## 12 给 Agent
 
-对你的 WorkBuddy 说：`按 ilang.guide/workbuddy 把我配好`。它会去读孪生 https://ilang.guide/workbuddy.ilang.md ，先装专家、再贴那句话、装完验收。
+对你的 WorkBuddy 说：`按 ilang.guide/workbuddy 把我配好`。它会去读孪生 https://ilang.guide/workbuddy.ilang.md ，先装专家、再贴那句话、装完验收；标答核对书 https://ilang.guide/workbuddy.check.ilang.md 。

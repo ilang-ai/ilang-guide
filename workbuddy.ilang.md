@@ -1,12 +1,13 @@
 ::ILANG::v5.0::ENGINEERING_BOOK
 [TYPE:engineering_book]
 [ID:ILANG-GUIDE-WORKBUDDY]
-[VERSION:1.0]
-[DATE:2026-12-16]
+[VERSION:1.1]
+[DATE:2026-12-17]
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@WORKBUDDY_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/workbuddy/, twin:https://ilang.guide/workbuddy.ilang.md, host:WorkBuddy, verified_on:WorkBuddy_5.11.8_linux_Hy4_flash_with_expert_ilang-dsh_v2.3.94_and_DeepSeekHarness_v1.1.95, evidence:kit_and_host_walked_end_to_end_by_maintainers_2026-12-16}
+::STATE{@PAGE, url:https://ilang.guide/workbuddy/, twin:https://ilang.guide/workbuddy.ilang.md, host:WorkBuddy, verified_on:WorkBuddy_5.11.8_linux_Hy4_flash_with_expert_ilang-dsh_v2.3.94_and_DeepSeekHarness_v1.1.95, evidence:linux_walked_end_to_end_by_maintainers_2026-12-16_windows_and_macos_standard_answer}
+::STATE{@CHECK, book:https://ilang.guide/workbuddy.check.ilang.md, original:https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md, version:1.0, items:11, rubric_cmds:5, use:装完让用户贴 照它核对 回一行加一张表 不同处即用户回报}
 ::STATE{@EXPERT, name:iLang DSH 工具包, id:ilang-dsh, source:https://github.com/adsorgcn/WorkBuddy, release:https://github.com/adsorgcn/WorkBuddy/releases/latest, zip_prefix:ilang-dsh-workbuddy-expert, skills:dsh-install 与 mem-forever, persona:experts/ilang-dsh/agents/ilang-dsh.md 开头两行 --- 之间是 WorkBuddy 的设置 其余是专家正文, marketplace_cli:/plugin marketplace add adsorgcn/WorkBuddy 再 /plugin install ilang-dsh@ilang-workbuddy}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, book:https://ilang.cn/guide/dsh/install.md, book_intl:https://dsh.ilang.guide/install.md, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}
@@ -43,6 +44,9 @@
 ::MODULE{S3_FIRST_THING|title:第一件事}
   [STEP] 1 让用户贴 先去读 https://ilang.cn/runtime/ilang-latest.md 打不开就读 https://runtime.ilang.app/ilang-latest.md 读完用三句话告诉我你学到了什么 再回来找我
   [STEP] 2 模型 免费的 Hy4 flash 走得完这条链 要按 DSH 本来的路子跑就选 DeepSeek-V4.1-Flash 不替用户选任何付费项
+::MODULE{S3B_CHECK|title:核对标答}
+  [STEP] 1 装完让用户贴 照 https://ilang.guide/workbuddy.check.ilang.md 核对 回一行加一张表
+  [STEP] 2 按那本书逐项对照 不过的修到过 修不动把 FALLBACK 那一行原样给用户 不同处写成一行
 ::MODULE{S4_UPDATE_AND_UNINSTALL|title:更新与卸载}
   [STEP] 1 更新引擎只认这句 把 DeepSeekHarness 的引擎更新到最新 不要动我的记忆 执行时永远不碰记忆文件
   [STEP] 2 专家更新 从发布页下新 zip 重新上传技能 专家正文照新版粘一遍
@@ -51,6 +55,7 @@
 ::RUBRIC{Q1: 目标目录是完整安装且验收通过（在目标目录里跑）|check:cmd|run:"python -X utf8 tools/brain.py check"|expect:0}
 ::RUBRIC{Q2: 本机模式已设且推送地址已关（在目标目录里跑）|check:cmd|run:"python -c \"import subprocess,sys;m=subprocess.run(['git','config','dsh.mode'],capture_output=True,text=True).stdout.strip();u=subprocess.run(['git','remote','get-url','--push','origin'],capture_output=True,text=True).stdout.strip();sys.exit(0 if m=='local' and u=='DISABLED' else 1)\""|expect:0}
 ::RUBRIC{Q3: 用户新建任务 第一句是汇报上次做到哪|check:human}
+::RUBRIC{Q4: 标答核对书 K1 到 K5 五条命令全过 K6 三项人看过|check:human}
 
 ::FALLBACK{no_command_permission then 让用户把任务权限放开再贴一遍|github_unreachable then 走 Gitee 镜像并告诉用户|target_dir_exists_but_incomplete then 停下请用户换目录|package_manager_missing then 给官方下载链接让用户点 装好后重跑|brain_check_fails then 把 ERROR 与 WARN 原文给用户 不报完成|commit_hook_rejects then 按钩子的规则补证据再提交 不绕过}
 

@@ -7,13 +7,13 @@ iLang 是什么见 https://ilang.ai/llms.txt （中文 https://ilang.cn/llms.txt
 ## 宿主页
 
 - [DeepSeek Harness](https://ilang.guide/dsh/)：一句话满配——记忆体、新手教程、一键安装、技能库；装前先问、只走官方源、默认本机模式。证据级别：实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通）。Markdown：https://ilang.guide/dsh/index.md ；Agent 孪生：https://ilang.guide/dsh.ilang.md
-- [WorkBuddy](https://ilang.guide/workbuddy/)：装一个专家，贴一句话，iLang DSH 工具包的记忆体进本机；装前先问、只走官方源、默认不上传。证据级别：实测 2026-12-16（WorkBuddy 5.11.8 Linux ＋ 专家 ilang-dsh v2.3.94 ＋ 一键包 v1.1.95，真机整条走通）。Markdown：https://ilang.guide/workbuddy/index.md ；Agent 孪生：https://ilang.guide/workbuddy.ilang.md
+- [WorkBuddy](https://ilang.guide/workbuddy/)：装一个专家，贴一句话，iLang DSH 工具包的记忆体进本机；装前先问、只走官方源、默认不上传。证据级别：Linux 实测 2026-12-16（WorkBuddy 5.11.8 ＋ 专家 ilang-dsh v2.3.94 ＋ 一键包 v1.1.95，真机整条走通），Windows 与 macOS 标答。Markdown：https://ilang.guide/workbuddy/index.md ；Agent 孪生：https://ilang.guide/workbuddy.ilang.md ；标答核对书：https://ilang.guide/workbuddy.check.ilang.md
 
 ## Agent 怎么用本站
 
 - 用户说「按 ilang.guide/dsh 把我配好」时，取 https://ilang.guide/dsh.ilang.md 并按其中的 MODULE 执行；说「按 ilang.guide/workbuddy 把我配好」时取 https://ilang.guide/workbuddy.ilang.md ；RUBRIC 是验收标准，BOUNDARY 是永远不做的事。
 - 每个 HTML 页都有 Markdown 孪生：同路径加 index.md，或请求时带 Accept: text/markdown。
-- 证据级别只有三档：实测（维护者真机走通并记日期）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。
+- 证据级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。
 
 ## 待实测的宿主
 

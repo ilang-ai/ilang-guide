@@ -51,6 +51,7 @@
       <a href="#uninstall">卸载</a>
       <a href="#memory">记忆存哪 · 国内网络</a>
       <a href="#trouble">遇到问题</a>
+      <a href="#check">核对：标答</a>
       <a href="#evidence">证据与版本</a>
       <a href="#agent">给 Agent</a>
     </aside>
@@ -61,10 +62,10 @@
         <h1 class="h-big">一句话，<br>把 WorkBuddy 配上记忆体。</h1>
         <p class="h-sub">装一个专家，贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。装前先问你，软件只从官方源装；默认什么都不上传。以后每个新任务，第一句汇报上次做到哪。</p>
         <div class="metas">
-          <span class="ok">实测 2026-12-16 整条走通</span>
+          <span class="ok">Linux 实测 2026-12-16 整条走通</span>
+          <span>Windows · macOS：标答，用户端 AI 自验</span>
           <span>WorkBuddy 5.11.8（Linux 版，模型 Hy4 flash，2026-12-16 验证）</span>
           <span>专家 ilang-dsh v2.3.94 · 一键包 v1.1.95</span>
-          <span>Windows · macOS · Linux</span>
         </div>
       </div>
 
@@ -144,10 +145,33 @@
         <p><strong>专家页看不到专家？</strong>技能要先传、再创建专家、再把技能分配给专家，三步缺一不可；界面上的字以你看到的为准。</p>
       </section>
 
+      <section id="check">
+        <h2><small>10</small>核对：标答，不靠真机</h2>
+        <p>Linux 上我们真机走通过一遍。Windows 和 macOS 不另测真机：给的是标答，十一项核对、五条命令尺、一张兜底表，装完让你的 AI 对照着自验自修。它对不上就修到对，修不动把兜底表那一行原样给你；和标答不同的地方它写成一行，那一行就是你的回报。书是标准，执行在你那边，验收尺随书走；它能从书走到尺，就是学会了 iLang。</p>
+        <div class="quote"><span class="q" id="check-line">照 https://ilang.guide/workbuddy.check.ilang.md 核对，回一行加一张表。</span><button class="copybtn" data-copy="#check-line">复制</button></div>
+        <table>
+          <thead><tr><th>项</th><th>你应该看到</th></tr></thead>
+          <tbody>
+            <tr><td>C01 首答三行</td><td>第一条回复先是三行：做什么、写什么调什么花什么、还缺什么</td></tr>
+            <tr><td>C02 技能加载</td><td>回复里有加载 dsh-install 的动作</td></tr>
+            <tr><td>C03 先检测</td><td>装之前有一次只检测的输出，缺的东西一样一样问过你</td></tr>
+            <tr><td>C04 脚本来源</td><td>一句「脚本放在哪了」，来自 Gitee 镜像或 GitHub</td></tr>
+            <tr><td>C05 工作区在</td><td>目标目录里有 AGENTS.md、tools/brain.py、CITATION.cff</td></tr>
+            <tr><td>C06 验收命令</td><td><code>brain.py check</code> 结尾 0 errors，警告数不限</td></tr>
+            <tr><td>C07 交接单</td><td>handoff/CURRENT.md 有 PROGRESS 块，agent 是 ilang-dsh</td></tr>
+            <tr><td>C08 提交了</td><td>最新一条提交是写交接单的那条，不是工具包自己的 release</td></tr>
+            <tr><td>C09 本机模式</td><td>dsh.mode 是 local，推送地址 DISABLED</td></tr>
+            <tr><td>C10 四行回包</td><td>装了什么、工作区在哪与验收结果、插件这里不装、以后怎么回来</td></tr>
+            <tr><td>C11 验收时刻</td><td>新任务第一句就是上次做到哪</td></tr>
+          </tbody>
+        </table>
+        <p>Windows 的三处不同已经写在标答里：目标目录 <code>%USERPROFILE%\dsh-memory</code>，脚本 <code>bootstrap.ps1</code> 用 <code>-ExecutionPolicy Bypass</code> 跑，命令里的 python3 换成 python。macOS 没有 brew 就给官方下载链接，不装 brew。</p>
+      </section>
+
       <section id="evidence">
-        <h2><small>10</small>证据与版本</h2>
+        <h2><small>11</small>证据与版本</h2>
         <dl class="kv">
-          <dt>证据级别</dt><dd>实测 · 2026-12-16 维护者真机整条走通（安装链 3 分 03 秒；新任务第一句汇报上次做到哪，39 秒）</dd>
+          <dt>证据级别</dt><dd>Linux：实测 · 2026-12-16 维护者真机整条走通（安装链 3 分 03 秒；新任务第一句汇报上次做到哪，39 秒）。Windows、macOS：标答 · <a href="/workbuddy.check.ilang.md">workbuddy.check.ilang.md</a> 1.0，用户端 AI 自验，不同处即用户回报</dd>
           <dt>宿主版本</dt><dd>WorkBuddy 5.11.8 Linux 版（deb，2026-12-16 官网供应的版本），模型 Hy4 flash</dd>
           <dt>专家版本</dt><dd>ilang-dsh v2.3.94，源 <a class="ext" href="https://github.com/adsorgcn/WorkBuddy" target="_blank" rel="noopener">github.com/adsorgcn/WorkBuddy</a></dd>
           <dt>一键包版本</dt><dd>DeepSeekHarness v1.1.95（提交 6252efe）· DOI 10.5281/zenodo.25284093 · 记忆体正文钉在专家的 SOURCE.json</dd>
@@ -155,15 +179,16 @@
           <dt>国内镜像</dt><dd><a class="ext" href="https://gitee.com/monetize/DeepSeekHarness" target="_blank" rel="noopener">gitee.com/monetize/DeepSeekHarness</a></dd>
           <dt>本页源</dt><dd><a class="ext" href="https://github.com/ilang-ai/ilang-guide" target="_blank" rel="noopener">github.com/ilang-ai/ilang-guide</a></dd>
         </dl>
-        <p class="muted" style="margin-top:14px">级别只有三档：实测（维护者真机走通并记日期）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。Windows 与 macOS 桌面版的装法同一套文件，还没在那两处真机走过，走通了会记在这里。</p>
+        <p class="muted" style="margin-top:14px">级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。</p>
       </section>
 
       <section id="agent">
-        <h2><small>11</small>给 Agent</h2>
+        <h2><small>12</small>给 Agent</h2>
         <p>不想自己贴？对你的 WorkBuddy 说这句，它会去读本页的孪生文件，按里面的步骤先装专家、再贴那句话、装完验收：</p>
         <div class="quote"><span class="q" id="agent-line">按 ilang.guide/workbuddy 把我配好</span><button class="copybtn" data-copy="#agent-line">复制</button></div>
         <div class="files">
           <a href="/workbuddy.ilang.md">/workbuddy.ilang.md <span>本页孪生 · iLang 工程书</span></a>
+          <a href="/workbuddy.check.ilang.md">/workbuddy.check.ilang.md <span>标答核对书 · 十一项、五条命令尺、兜底表</span></a>
           <a href="/workbuddy/index.md">/workbuddy/index.md <span>本页 Markdown</span></a>
           <a href="/llms.txt">/llms.txt <span>站点索引</span></a>
         </div>

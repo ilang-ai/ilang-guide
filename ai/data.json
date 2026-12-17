@@ -1,10 +1,11 @@
 {
   "site": "https://ilang.guide",
   "mirror": "https://ilang.cn/guide",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "language": "zh",
   "evidence_levels": {
     "tested_by_maintainers": "实测：维护者在真机上走通并记下日期",
+    "standard_answer": "标答：我们给标答和验收尺，用户端的 AI 对照自验自修，对不上的那一行就是用户回报",
     "user_reported": "用户回报：真实用户走通",
     "untested": "待实测：还没人走通，不写「已适配」，不上页面"
   },
@@ -118,7 +119,18 @@
       "verify": "新建一个任务，选这个专家，贴一句「进我的记忆体，看看上次到哪了。」；它的第一句应该是汇报上次做到哪。看到了，就是装好了。",
       "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
       "uninstall": "删掉 dsh-memory 那个文件夹，专家页删掉专家和两个技能，就全没了；装过的只有你点头同意过的 Git 和 Python。",
-      "agent_line": "按 ilang.guide/workbuddy 把我配好"
+      "agent_line": "按 ilang.guide/workbuddy 把我配好",
+      "platform_evidence": {
+        "linux": "tested_by_maintainers",
+        "windows": "standard_answer",
+        "macos": "standard_answer"
+      },
+      "check": {
+        "book": "https://ilang.guide/workbuddy.check.ilang.md",
+        "original": "https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md",
+        "version": "1.0",
+        "line": "照 https://ilang.guide/workbuddy.check.ilang.md 核对，回一行加一张表。"
+      }
     }
   ]
 }
