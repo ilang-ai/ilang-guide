@@ -1,7 +1,7 @@
 {
   "site": "https://ilang.guide",
   "mirror": "https://ilang.cn/guide",
-  "updated": "2026-12-04",
+  "updated": "2026-12-16",
   "language": "zh",
   "evidence_levels": {
     "tested_by_maintainers": "实测：维护者在真机上走通并记下日期",
@@ -12,12 +12,20 @@
     {
       "id": "dsh",
       "name": "DeepSeek Harness",
-      "aliases": ["DSH", "deepseek-harness", "DeepSeekHarness"],
+      "aliases": [
+        "DSH",
+        "deepseek-harness",
+        "DeepSeekHarness"
+      ],
       "evidence_level": "tested_by_maintainers",
       "evidence_date": "2026-12-04",
       "host_version": "0.2.2-rc.5",
       "host_verified_on": "2026-12-04",
-      "platforms": ["windows", "macos", "linux"],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
       "kit": {
         "name": "DeepSeekHarness",
         "version": "1.1.68",
@@ -29,7 +37,11 @@
       "page": "https://ilang.guide/dsh/",
       "markdown": "https://ilang.guide/dsh/index.md",
       "twin": "https://ilang.guide/dsh.ilang.md",
-      "mirror": { "page": "https://ilang.cn/guide/dsh/", "markdown": "https://ilang.cn/guide/dsh/index.md", "twin": "https://ilang.cn/guide/dsh.ilang.md" },
+      "mirror": {
+        "page": "https://ilang.cn/guide/dsh/",
+        "markdown": "https://ilang.cn/guide/dsh/index.md",
+        "twin": "https://ilang.cn/guide/dsh.ilang.md"
+      },
       "agent_line": "按 ilang.guide/dsh 把我配好",
       "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.cn/guide/dsh/install.md 做。",
       "first_sentence": "先去读 https://runtime.ilang.app/ilang-latest.md（国内打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
@@ -37,10 +49,76 @@
       "verify": "关掉这个窗口，重开一个，把那个文件夹选为工作区，贴一句「进我的记忆体目录，看看上次到哪了。」；它的第一句应该汇报上次做到哪。看到了，就是装好了。",
       "uninstall": "删掉那个文件夹，DSH 里把工作区换掉，就全没了；装过的只有你点头同意过的 Git 和 Python。"
     },
-    { "id": "claude-code", "name": "Claude Code", "evidence_level": "untested" },
-    { "id": "codex", "name": "Codex", "evidence_level": "untested" },
-    { "id": "gemini-cli", "name": "Gemini CLI", "evidence_level": "untested" },
-    { "id": "grok-bot", "name": "Grok Bot", "evidence_level": "untested" },
-    { "id": "workbuddy", "name": "WorkBuddy", "evidence_level": "untested" }
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "evidence_level": "untested"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "evidence_level": "untested"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "evidence_level": "untested"
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "evidence_level": "untested"
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
+      "evidence_level": "tested_by_maintainers",
+      "aliases": [
+        "CodeBuddy",
+        "WorkBuddy 国内版",
+        "workbuddy",
+        "腾讯 WorkBuddy"
+      ],
+      "page": "https://ilang.guide/workbuddy/",
+      "markdown": "https://ilang.guide/workbuddy/index.md",
+      "twin": "https://ilang.guide/workbuddy.ilang.md",
+      "mirror": {
+        "page": "https://ilang.cn/guide/workbuddy/",
+        "markdown": "https://ilang.cn/guide/workbuddy/index.md",
+        "twin": "https://ilang.cn/guide/workbuddy.ilang.md"
+      },
+      "evidence_date": "2026-12-16",
+      "host_version": "5.11.8 (Linux deb, model Hy4 flash)",
+      "host_verified_on": "2026-12-16",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "expert": {
+        "name": "iLang DSH 工具包",
+        "id": "ilang-dsh",
+        "version": "2.3.94",
+        "source": "https://github.com/adsorgcn/WorkBuddy",
+        "release": "https://github.com/adsorgcn/WorkBuddy/releases/latest",
+        "site": "https://adsorgcn.github.io/WorkBuddy/",
+        "verified_on": "2026-12-16"
+      },
+      "kit": {
+        "name": "DeepSeekHarness",
+        "version": "1.1.95",
+        "commit": "6252efe",
+        "repo": "https://github.com/adsorgcn/DeepSeekHarness",
+        "mirror": "https://gitee.com/monetize/DeepSeekHarness",
+        "verified_on": "2026-12-16",
+        "doi": "10.5281/zenodo.25284093"
+      },
+      "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.cn/guide/dsh/install.md 做。",
+      "first_sentence": "先去读 https://ilang.cn/runtime/ilang-latest.md（打不开就读 https://runtime.ilang.app/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
+      "verify": "新建一个任务，选这个专家，贴一句「进我的记忆体，看看上次到哪了。」；它的第一句应该是汇报上次做到哪。看到了，就是装好了。",
+      "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
+      "uninstall": "删掉 dsh-memory 那个文件夹，专家页删掉专家和两个技能，就全没了；装过的只有你点头同意过的 Git 和 Python。",
+      "agent_line": "按 ilang.guide/workbuddy 把我配好"
+    }
   ]
 }
