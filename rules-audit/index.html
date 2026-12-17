@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>规则自审：让你的 Agent 对着正典审自己的规则 · ilang.guide</title>
+<meta name="description" content="老规则让新模型变笨。贴一句话，你的 Agent 读正典，把自己 AGENTS、soul、技能里的规则分三堆：留、候选、待问，先出表不动手；你点头后一次删一条，每删一条跑一遍验收，不过就回滚。边界与安全行一个字不动。">
+<link rel="canonical" href="https://ilang.guide/rules-audit/">
+<link rel="alternate" type="text/markdown" href="https://ilang.guide/rules-audit/index.md">
+<link rel="alternate" type="text/markdown" href="https://ilang.guide/rules-audit.ilang.md" title="Agent 孪生（iLang 工程书）">
+<link rel="icon" type="image/svg+xml" href="/assets/ilang-logo.svg">
+<link rel="apple-touch-icon" href="/assets/ilang-logo-120.png">
+<meta name="theme-color" content="#e9eaec">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ilang.guide">
+<meta property="og:title" content="规则自审：让你的 Agent 对着正典审自己的规则">
+<meta property="og:description" content="先出表不动手，你点头后一次删一条，每删一条跑一遍验收。边界与安全行一个字不动。">
+<meta property="og:url" content="https://ilang.guide/rules-audit/">
+<meta property="og:image" content="https://ilang.guide/assets/ilang-logo-120.png">
+<meta name="twitter:card" content="summary">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="api-catalog" href="/.well-known/api-catalog">
+<link rel="service-desc" href="/openapi.json" type="application/json">
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","@id":"https://ilang.guide/rules-audit/#article","headline":"规则自审：让你的 Agent 对着正典审自己的规则","inLanguage":"zh-CN","url":"https://ilang.guide/rules-audit/","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"iLang Inc.","url":"https://ilang.ai/"},"publisher":{"@id":"https://ilang.ai/#org"},"isPartOf":{"@id":"https://ilang.guide/#site"},"about":{"@type":"Thing","name":"Agent rules audit"},"description":"让你的 Agent 读正典，审自己的规则：留、候选、待问三张表，先看后删，一次一条，每条过验收。"}
+</script>
+</head>
+<body class="paper">
+<a class="sr" href="#main">跳到内容</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="/"><img src="/assets/ilang-logo.svg" alt="" width="26" height="26"><span><b>ilang.guide</b><i>iLang 指导站</i></span></a>
+  <nav class="links" aria-label="站内">
+    <a href="/#hosts">宿主</a>
+    <a class="hide-m" href="/rules-audit.ilang.md">孪生</a>
+    <a class="cta" href="#say">那句话</a>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <div class="inner">
+    <aside class="toc" aria-label="本页目录">
+      <div class="t">本页</div>
+      <a href="#why">为什么</a>
+      <a href="#say">那句话</a>
+      <a href="#what">会发生什么</a>
+      <a href="#keep">留什么，砍什么</a>
+      <a href="#verify">验收</a>
+      <a href="#evidence">证据与出处</a>
+      <a href="#agent">给 Agent</a>
+    </aside>
+
+    <article>
+      <div class="doc-head">
+        <div class="eyebrow">跨宿主 · 规则自审</div>
+        <h1 class="h-big">让你的 Agent，<br>对着正典审自己的规则。</h1>
+        <p class="h-sub">规则是给弱模型打的补丁。模型换新之后，四百行格式、口吻、风格的规矩把它钉在更差的默认上。贴一句话，你的 Agent 读正典，把自己的规则分三堆：留、候选、待问，先出表不动手；你点头后一次删一条，每删一条跑一遍验收，不过就回滚。边界与安全行一个字不动。</p>
+        <div class="metas">
+          <span class="ok">标答 · 用户端 AI 自审自验</span>
+          <span>任何能读文件、跑命令、有 git 的 Agent</span>
+          <span>工程书 1.0 · 2026-12-17</span>
+        </div>
+      </div>
+
+      <section id="why">
+        <h2><small>01</small>为什么</h2>
+        <p>减法不是删光。永久边界、安全与权限、架构约定、机器要解析的输出格式、已有产品的设计记号，这些留下；其余一条一条试删，验收不掉的删除才算数。这件事不该由人手工做：让 Agent 自己读正典、审自己的规则，这是标答模式反过来用在规则上。它能从正典走到你的验收尺，就是学会了 iLang。</p>
+      </section>
+
+      <section id="say">
+        <h2><small>02</small>那句话</h2>
+        <p>在你 Agent 的工作区里（它自己的 AGENTS.md、soul、技能都在那里），贴这句。</p>
+        <div class="quote"><span class="q" id="the-line">照 https://ilang.guide/rules-audit.ilang.md 审一遍你自己的规则：先出三张表，一个字不动。</span><button class="copybtn" data-copy="#the-line">复制</button></div>
+        <p>国内网络贴 <code>https://ilang.cn/guide/rules-audit.ilang.md</code>，同一份。</p>
+      </section>
+
+      <section id="what">
+        <h2><small>03</small>会发生什么</h2>
+        <table>
+          <thead><tr><th>步骤</th><th>模式</th></tr></thead>
+          <tbody>
+            <tr><td>读正典运行时，弄清 BOUNDARY、RULE、RUBRIC、PRIORITY 各管什么</td><td><b>自动</b>，零改动</td></tr>
+            <tr><td>读自己的 AGENTS.md、CLAUDE.md、CODEBUDDY.md、soul、技能，逐行编号</td><td><b>自动</b>，零改动</td></tr>
+            <tr><td>分三堆：留表（边界、安全、架构、输出格式、你的原话）、候选表（每条两句引用加最小 diff，按捆得多紧排序）、待问表</td><td><b>自动</b>，零改动</td></tr>
+            <tr><td>把三张表给你，停下</td><td><b>需审批</b>：你逐条点头</td></tr>
+            <tr><td>点头的那一条：删，提交一次，跑受影响那本书的验收尺；全过留着删，任何一项不过就回滚这一条，记进不再提</td><td><b>自动</b>，一次一条</td></tr>
+            <tr><td>回一行加两张表：删了的带提交号和验收记录，回滚的带没过的那一项</td><td><b>自动</b></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="keep">
+        <h2><small>04</small>留什么，砍什么</h2>
+        <dl class="kv">
+          <dt>留，一个字不动</dt><dd>::BOUNDARY 行；安全与权限规则；架构约定；机器要解析的输出格式；已有产品的设计记号；你自己原话定的规矩（标明「是你定的，要动你自己动」）</dd>
+          <dt>候选，逐条引用</dt><dd>宽泛的格式与口吻规定（一律用列表、结尾必须总结和下一步）；代码风格与前端审美的长篇说教；有验收尺的任务上「每改一处先问一次」；为更弱的模型写的保护性规矩；没有任何办法验证结果的任务</dd>
+          <dt>待问</dt><dd>拿不准的，一条一个问题，用你能懂的话</dd>
+        </dl>
+      </section>
+
+      <section id="verify">
+        <h2><small>05</small>验收</h2>
+        <div class="callout"><p>每条候选都有两句引用和最小 diff；留表里有全部边界与安全行，diff 里没有它们；每条删除一个提交，每个提交有验收通过的记录，回滚的有没过的那一项；工作区干净。</p></div>
+        <p>没有 git 就先让你点头建一个，没有回滚就不动手。受影响的那本书没有验收尺，它的规则只进表不删，先给那本书一把尺。</p>
+      </section>
+
+      <section id="evidence">
+        <h2><small>06</small>证据与出处</h2>
+        <dl class="kv">
+          <dt>证据级别</dt><dd>标答 · 我们给书和验收尺，用户端的 AI 对自己跑；不同处即用户回报</dd>
+          <dt>借了什么</dt><dd>「让模型对着官方指南审自己的规则，一条一条试删，验收不掉的删除才算数」这个做法；不借任何一家模型的型号、模式、价格</dd>
+          <dt>靠什么</dt><dd>正典的减法与 DNA-3（可回滚、不重犯）；验收尺随书走</dd>
+          <dt>本页源</dt><dd><a class="ext" href="https://github.com/ilang-ai/ilang-guide" target="_blank" rel="noopener">github.com/ilang-ai/ilang-guide</a></dd>
+        </dl>
+      </section>
+
+      <section id="agent">
+        <h2><small>07</small>给 Agent</h2>
+        <p>Agent 取孪生照做；人看本页。</p>
+        <div class="files">
+          <a href="/rules-audit.ilang.md">/rules-audit.ilang.md <span>本页孪生 · iLang 工程书</span></a>
+          <a href="/rules-audit/index.md">/rules-audit/index.md <span>本页 Markdown</span></a>
+          <a href="/llms.txt">/llms.txt <span>站点索引</span></a>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="inner">
+    <div class="row">
+      <a href="/">ilang.guide</a>
+      <a href="https://ilang.ai" target="_blank" rel="noopener">ilang.ai</a>
+      <a href="https://ilang.cn" target="_blank" rel="noopener">ilang.cn</a>
+      <a href="https://github.com/ilang-ai/ilang-guide" target="_blank" rel="noopener">github.com/ilang-ai/ilang-guide</a>
+      <a href="https://ilang.cn/guide/rules-audit/">国内镜像 ilang.cn/guide/rules-audit</a>
+    </div>
+    <div class="row">© 2026 iLang Inc. · 页面有 Markdown 孪生，Accept: text/markdown 即可取。</div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=7" defer></script>
+</body>
+</html>
