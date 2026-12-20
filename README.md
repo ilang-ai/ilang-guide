@@ -1,5 +1,7 @@
 # ilang.guide
 
+[![iLang in use](https://ilang.ai/api/pulse-badge)](https://ilang.ai/pulse/)
+
 **iLang 官方指导站：怎么在你的 Agent 上用 iLang。** 一个宿主一页。人看页面，Agent 取 `.ilang.md` 孪生照做。
 
 The official iLang guide site: how to set iLang up on your agent, one host per page. Humans read the page; agents take the `.ilang.md` twin and execute it.
