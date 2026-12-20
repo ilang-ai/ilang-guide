@@ -51,6 +51,7 @@
       <h1 class="h-display" data-out="0.86">一句话。</h1>
       <p class="h-display l2" data-in="0.10" data-span="0.18" data-out="0.86">你的 Agent 就满配了。</p>
       <p class="h-sub" data-in="0.32" data-span="0.16" data-out="0.86">人看这一页，Agent 取孪生文件照做。<br>记忆体、新手教程、一键安装、技能库——你只粘贴，只点头。</p>
+      <p class="h-sub pulse-line" id="pulse-line" data-in="0.40" data-span="0.16" data-out="0.86" hidden>iLang 服务器累计调用 <b data-pulse="total">·</b> 次，还在增加。</p>
     </div>
     <div class="cue" data-out="0.06" data-span="0.06" aria-hidden="true"><i></i>往下</div>
   </div>
@@ -208,5 +209,11 @@
   </div>
 </footer>
 <script src="/assets/site.js?v=7" defer></script>
+<script>
+// 累计调用数：在 ilang.cn 的镜像上读同源 /api/pulse，在 ilang.guide 上读 ilang.ai/api/pulse；取不到就不显示这一行。
+(function(){var p=document.getElementById('pulse-line');if(!p||!window.fetch)return;var u=/ilang\.cn$/.test(location.hostname)?'/api/pulse':'https://ilang.ai/api/pulse';
+fetch(u,{headers:{accept:'application/json'}}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||d.total==null)return;p.querySelector('[data-pulse]').textContent=Number(d.total).toLocaleString('en-US');p.hidden=false;}).catch(function(){});})();
+</script>
+
 </body>
 </html>

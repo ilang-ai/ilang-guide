@@ -268,3 +268,7 @@ body.paper ::selection{background:rgba(122,90,28,.25)}
   .quote .q{padding-right:0;padding-bottom:40px}
   .copybtn{top:auto;bottom:10px;right:10px}
 }
+
+/* the live count under the hero sub, 2026-12-20 */
+.pulse-line b{font-weight:600;font-variant-numeric:tabular-nums}
+.pulse-line[hidden]{display:none}
