@@ -62,6 +62,7 @@ DeepSeek Harness 货架上的官方插件在 Gemini CLI 里不装。
 
 ## 09 遇到问题
 
+- 它问要不要信任这个文件夹：选信任 Gemini CLI 不信任的目录里不跑命令 无人值守的机器设环境变量 GEMINI_CLI_TRUST_WORKSPACE=true。
 - 它每一步都问要不要允许：正常 点允许 或者启动时加 --approval-mode auto_edit 跑命令还是会问 这是它的规矩。
 - 新开的 gemini 像没装过：多半不在那个文件夹里 先 cd 进 dsh-memory 再运行 gemini 它读的是当前文件夹的 GEMINI.md 底栏会显示读到了几个 context 文件。
 - 它说提交被钩子拦下：那是记忆体自带的审查钩子在工作 它会按规则补上证据再提交 不绕过 真卡住把屏幕上的内容原样贴给它。

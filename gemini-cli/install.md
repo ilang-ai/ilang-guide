@@ -9,8 +9,9 @@
 ::FACT{context|conf:confirmed}
   T:用户在 Gemini CLI 里贴了一句 帮我装 iLang DSH 工具包 照 https://ilang.guide/gemini-cli/install.md 做 这页就是那句话的全文 国内镜像 https://ilang.cn/guide/gemini-cli/install.md 是同一份 你读完照做 用户什么都不用懂
   T:工具包仓库 https://github.com/adsorgcn/DeepSeekHarness 国内镜像 https://gitee.com/monetize/DeepSeekHarness 两边同源
-  T:安装脚本在仓库根目录 Windows 用 bootstrap.ps1 macOS 和 Linux 用 bootstrap.sh 默认只检测不改动 加 -Install -Yes 才执行
+  T:安装脚本在仓库根目录 Windows 用 bootstrap.ps1 macOS 和 Linux 用 bootstrap.sh 默认只检测不改动 加 -Install -Yes 才执行 脚本只到 brain.py check 为止 交接单由你写
   T:国内用户 GitHub 时常不通 gitee 镜像三网都快 和 GitHub 同源 先走它 owner 2026-11-19 定 镜像的权重排前面
+  T:Linux 和 macOS 上命令是 python3 Windows 是 python 书里写 python 的地方照系统换
   T:Gemini CLI 不是 DeepSeek Harness 没有它的插件系统 原书第五步装官方插件在这里不做 Gemini CLI 在哪个文件夹里启动 就自动读那个文件夹里的 GEMINI.md 工具包自带这个文件
 
 ::STATE{@USER, role:decision_maker, is:在 Gemini CLI 里贴了那一句的人 可能什么都不懂, does:每次你问装不装时点头或摇头, never:自己敲命令 自己找软件}
@@ -52,6 +53,7 @@
   [STEP] 1 用户点头的 照 @BOOTSTRAP 的执行跑法跑 加 -Install -Yes 脚本会克隆仓库 跑 brain.py init 和 check 建档案 写交接单 设本机模式
   [STEP] 2 哪一步失败 看报错 自己修 修好接着跑 被权限拦了向用户申请一次放行
   [STEP] 3 跑完看 brain.py check 是不是 0 错 不是就修到是
+  [STEP] 4 脚本不写交接单 你来写 在目标目录打开 handoff/CURRENT.md 把 PROGRESS 块填成这次的事 date 今天 done 装好 iLang DSH 工具包 brain.py check 0 错 next 认识用户 unverified 无 其余占位不动 然后 git add -A 再 git commit -m 记一句 handoff: install 提交被钩子拦下就按它输出的规则补上再提交 不加 --no-verify
 ::MODULE{M4_HOST|title:第五步 Gemini CLI 这里不装扩展}
   [STEP] 1 告诉用户一句 Gemini CLI 读的是文件夹里的 GEMINI.md 工具包自带 不用装扩展 工具包里那个 gemini-extension.json 是给别的用法的 这里不用 不要把整个工具包装成扩展
   [STEP] 2 货架 https://dsh.ilang.guide/market/ 上的官方插件是给 DeepSeek Harness 装的 这里不装 不问

@@ -64,6 +64,7 @@ DeepSeek Harness 货架上的官方插件在 Claude Code 里不装。
 ## 09 遇到问题
 
 - 它说没有权限跑命令：弹出来的 Allow 点一下 或者用 claude 启动时选 accept edits 再贴一遍。
+- 它说 python 命令不存在：Linux 和 macOS 上叫 python3 让它换成 python3 再跑 不用装东西。
 - 新开的 claude 像没装过：多半不在那个文件夹里 先 cd 进 dsh-memory 再运行 claude 它读的是当前文件夹的 CLAUDE.md。
 - 它说提交被钩子拦下：那是记忆体自带的审查钩子在工作 它会按规则补上证据再提交 不绕过 真卡住把屏幕上的内容原样贴给它。
 

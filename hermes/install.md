@@ -9,8 +9,9 @@
 ::FACT{context|conf:confirmed}
   T:用户在 Hermes Agent 里贴了一句 帮我装 iLang DSH 工具包 照 https://ilang.guide/hermes/install.md 做 这页就是那句话的全文 国内镜像 https://ilang.cn/guide/hermes/install.md 是同一份 你读完照做 用户什么都不用懂
   T:工具包仓库 https://github.com/adsorgcn/DeepSeekHarness 国内镜像 https://gitee.com/monetize/DeepSeekHarness 两边同源
-  T:安装脚本在仓库根目录 Windows 用 bootstrap.ps1 macOS 和 Linux 用 bootstrap.sh 默认只检测不改动 加 -Install -Yes 才执行
+  T:安装脚本在仓库根目录 Windows 用 bootstrap.ps1 macOS 和 Linux 用 bootstrap.sh 默认只检测不改动 加 -Install -Yes 才执行 脚本只到 brain.py check 为止 交接单由你写
   T:国内用户 GitHub 时常不通 gitee 镜像三网都快 和 GitHub 同源 先走它 owner 2026-11-19 定 镜像的权重排前面
+  T:Linux 和 macOS 上命令是 python3 Windows 是 python 书里写 python 的地方照系统换
   T:Hermes Agent 不是 DeepSeek Harness 没有它的插件系统 原书第五步装官方插件在这里不做 Hermes 不按文件夹读文件 它有自己的记忆插件 mem-forever 把插件指到工具包的文件夹 每次会话开始它就读交接单 画像和索引
 
 ::STATE{@USER, role:decision_maker, is:在 Hermes Agent 里贴了那一句的人 可能什么都不懂, does:每次你问装不装时点头或摇头, never:自己敲命令 自己找软件}
@@ -52,6 +53,7 @@
   [STEP] 1 用户点头的 照 @BOOTSTRAP 的执行跑法跑 加 -Install -Yes 脚本会克隆仓库 跑 brain.py init 和 check 建档案 写交接单 设本机模式
   [STEP] 2 哪一步失败 看报错 自己修 修好接着跑 被权限拦了向用户申请一次放行
   [STEP] 3 跑完看 brain.py check 是不是 0 错 不是就修到是
+  [STEP] 4 脚本不写交接单 你来写 在目标目录打开 handoff/CURRENT.md 把 PROGRESS 块填成这次的事 date 今天 done 装好 iLang DSH 工具包 brain.py check 0 错 next 认识用户 unverified 无 其余占位不动 然后 git add -A 再 git commit -m 记一句 handoff: install 提交被钩子拦下就按它输出的规则补上再提交 不加 --no-verify
 ::MODULE{M4_HOST|title:第五步 把 Hermes 的记忆接到这个文件夹 问一次}
   [STEP] 1 问用户一次 要不要把 Hermes 的记忆接到刚装好的文件夹 不接的话 Hermes 新会话看不到这份记忆
   [STEP] 2 用户点头 依次跑 hermes plugins install mem-forever 然后 hermes config set memory.provider mem-forever 然后 hermes config set memory.mem-forever.repo 目标目录的绝对路径 三条都看到成功才算
