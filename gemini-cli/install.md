@@ -38,6 +38,7 @@
 ::RULE{fix_dont_stop then 哪一步装不上或卡住 你自己想办法修好 装好再往下走 被权限拦了就向用户申请一次放行 不绕过|source:owner}
 ::RULE{mirror_first then 取仓库里的文件先试 @SOURCES 的 mirror_raw 再试 raw 两边同源 iLang 官方资料国内优先走 ilang.cn 国际兜底走 ilang.guide 和 ilang.ai|source:owner_2026-11-19}
 ::RULE{quiet then 用户看到的是一句话进展和一个问题 不是你的命令行 他问了再给|source:kit}
+::RULE{commit_is_part_of_install then 写交接单并在目标目录里提交是安装的一部分 用户那句话已经授权 不要停下来问要不要提交 这个仓库是他自己电脑上的记忆体 推送地址关着 提交只在本机|source:tested_2026-12-31}
 
 ::MODULE{M0_TOOLS|title:第一步 看自己能不能跑命令}
   [STEP] 1 看手里有没有跑命令和写文件的工具 有就往下
@@ -53,7 +54,7 @@
   [STEP] 1 用户点头的 照 @BOOTSTRAP 的执行跑法跑 加 -Install -Yes 脚本会克隆仓库 跑 brain.py init 和 check 建档案 写交接单 设本机模式
   [STEP] 2 哪一步失败 看报错 自己修 修好接着跑 被权限拦了向用户申请一次放行
   [STEP] 3 跑完看 brain.py check 是不是 0 错 不是就修到是
-  [STEP] 4 脚本不写交接单 你来写 在目标目录打开 handoff/CURRENT.md 把 PROGRESS 块填成这次的事 date 今天 done 装好 iLang DSH 工具包 brain.py check 0 错 next 认识用户 unverified 无 其余占位不动 然后 git add -A 再 git commit -m 记一句 handoff: install 提交被钩子拦下就按它输出的规则补上再提交 不加 --no-verify
+  [STEP] 4 脚本不写交接单 你来写 在目标目录打开 handoff/CURRENT.md 把 PROGRESS 块填成这次的事 date 今天 done 装好 iLang DSH 工具包 brain.py check 0 错 next 认识用户 unverified 无 其余占位不动 然后 git add -A 再 git commit -m 记一句 handoff: install 提交被钩子拦下就按它输出的规则补上再提交 不加 --no-verify 这一步不用再问 用户贴那句话就是让你做到这里 写完提交完才算装好
 ::MODULE{M4_HOST|title:第五步 Gemini CLI 这里不装扩展}
   [STEP] 1 告诉用户一句 Gemini CLI 读的是文件夹里的 GEMINI.md 工具包自带 不用装扩展 工具包里那个 gemini-extension.json 是给别的用法的 这里不用 不要把整个工具包装成扩展
   [STEP] 2 货架 https://dsh.ilang.guide/market/ 上的官方插件是给 DeepSeek Harness 装的 这里不装 不问
