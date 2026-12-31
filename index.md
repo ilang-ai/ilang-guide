@@ -17,13 +17,14 @@ iLang 官方指导站：怎么在你的 Agent 上用 iLang。一个宿主一页�
 | 宿主 | 证据级别 | 页面 |
 |---|---|---|
 | DeepSeek Harness | 实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通） | https://ilang.guide/dsh/ |
-| Claude Code | 待实测 | — |
-| Codex | 待实测 | — |
-| Gemini CLI | 待实测 | — |
+| WorkBuddy | Linux 实测 2026-12-16（WorkBuddy 5.11.8 ＋ 专家 ilang-dsh v2.3.94 ＋ 一键包 v1.1.95），Windows 与 macOS 标答 | https://ilang.guide/workbuddy/ |
+| Claude Code | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/claude-code/ |
+| Codex | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/codex/ |
+| Hermes Agent | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/hermes/ |
+| Gemini CLI | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/gemini-cli/ |
 | Grok Bot | 待实测 | — |
-| WorkBuddy | 待实测 | — |
 
-证据级别只有三档：实测（维护者真机走通并记日期）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。
+证据级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。
 
 ## 相关
 

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hermes Agent：一句话配上记忆体 · ilang.guide</title>
+<meta name="description" content="在 Hermes Agent 上用 iLang：贴一句话，它把 iLang DSH 工具包的记忆体装进本机一个文件夹，再把记忆插件指过去。装前先问你，软件只从官方源装，默认什么都不上传。含验收时刻、第一件事、更新与卸载。">
+<link rel="canonical" href="https://ilang.guide/hermes/">
+<link rel="alternate" type="text/markdown" href="https://ilang.guide/hermes/index.md">
+<link rel="alternate" type="text/markdown" href="https://ilang.guide/hermes.ilang.md" title="Agent 孪生（iLang 工程书）">
+<link rel="icon" type="image/svg+xml" href="/assets/ilang-logo.svg">
+<link rel="apple-touch-icon" href="/assets/ilang-logo-120.png">
+<meta name="theme-color" content="#e9eaec">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ilang.guide">
+<meta property="og:title" content="Hermes Agent：一句话配上记忆体">
+<meta property="og:description" content="贴一句话，Hermes 把 iLang DSH 工具包的记忆体装进本机，记忆插件指过去就有记忆。装前先问你，只走官方源，默认不上传。">
+<meta property="og:url" content="https://ilang.guide/hermes/">
+<meta property="og:image" content="https://ilang.guide/assets/ilang-logo-120.png">
+<meta name="twitter:card" content="summary">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="api-catalog" href="/.well-known/api-catalog">
+<link rel="service-desc" href="/openapi.json" type="application/json">
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","@id":"https://ilang.guide/hermes/#article","headline":"Hermes Agent：一句话配上记忆体","inLanguage":"zh-CN","url":"https://ilang.guide/hermes/","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"iLang Inc.","url":"https://ilang.ai/"},"publisher":{"@id":"https://ilang.ai/#org"},"isPartOf":{"@id":"https://ilang.guide/#site"},"about":{"@type":"SoftwareApplication","name":"Hermes Agent","applicationCategory":"DeveloperApplication"},"description":"在 Hermes Agent 上用 iLang：贴一句话，它把 iLang DSH 工具包的记忆体装进本机一个文件夹，再把记忆插件指过去"。}
+</script>
+</head>
+<body class="paper">
+<a class="sr" href="#main">跳到内容</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="/"><img src="/assets/ilang-logo.svg" alt="" width="26" height="26"><span><b>ilang.guide</b><i>iLang 指导站</i></span></a>
+  <nav class="links" aria-label="站内">
+    <a href="/#hosts">宿主</a>
+    <a class="hide-m" href="/hermes.ilang.md">孪生</a>
+    <a class="cta" href="#say">那句话</a>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <div class="inner">
+    <aside class="toc" aria-label="本页目录">
+      <div class="t">本页</div>
+      <a href="#host">先有宿主</a>
+      <a href="#say">那句话</a>
+      <a href="#what">会发生什么</a>
+      <a href="#verify">验收时刻</a>
+      <a href="#first">第一件事</a>
+      <a href="#update">更新与每个新会话</a>
+      <a href="#uninstall">卸载</a>
+      <a href="#memory">记忆存哪 · 国内网络</a>
+      <a href="#trouble">遇到问题</a>
+      <a href="#evidence">证据与版本</a>
+      <a href="#agent">给 Agent</a>
+    </aside>
+
+    <article>
+      <div class="doc-head">
+        <div class="eyebrow">宿主 05 · Hermes Agent</div>
+        <h1 class="h-big">一句话，<br>把 Hermes Agent 配上记忆体。</h1>
+        <p class="h-sub">对 Hermes Agent 贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹，再把自己的记忆插件指过去：画像、一文件一记忆、交接单、账本。以后每个新会话，第一句汇报上次做到哪。装前先问你，软件只从官方源装，默认什么都不上传。</p>
+        <div class="metas">
+          <span>标答 2026-12-31 · 等真机</span>
+          <span>Hermes Agent 官方当前版本</span>
+          <span>一键包 v1.1.102</span>
+          <span>Windows · macOS · Linux</span>
+        </div>
+      </div>
+
+      <section id="host">
+        <h2><small>01</small>先有宿主</h2>
+        <p>Hermes Agent 要先装好、能在终端里跑命令。官方安装方式一条：</p>
+        <div class="quote"><span class="q" id="cli-line">curl -fsSL https://hermesagent.com/install.sh | bash</span><button class="copybtn" data-copy="#cli-line">复制</button></div>
+        <p>官方文档：<a class="ext" href="https://hermesagent.com/docs" target="_blank" rel="noopener">hermesagent.com/docs</a>。Hermes 不按文件夹读文件 它有自己的记忆插件 mem-forever 把插件指到工具包的文件夹 每次会话开始它就读交接单 画像和索引。</p>
+      </section>
+
+      <section id="say">
+        <h2><small>02</small>那句话</h2>
+        <p>打开 Hermes Agent，把下面这句原样贴给它。</p>
+        <div class="quote"><span class="q" id="the-line">帮我装 iLang DSH 工具包，照 https://ilang.guide/hermes/install.md 做。</span><button class="copybtn" data-copy="#the-line">复制</button></div>
+        <p>它先用三行说清自己：做什么、这次会写什么调什么花什么、还缺你什么。然后<strong>只检测不改动</strong>，缺什么一样一样问你，你点头的才装；都从官方源。它自己会跑命令 第一次装东西问你的时候点头。国内镜像同一份：<code>https://ilang.cn/guide/hermes/install.md</code>。</p>
+      </section>
+
+      <section id="what">
+        <h2><small>03</small>会发生什么</h2>
+        <table>
+          <thead><tr><th>步骤</th><th>模式</th></tr></thead>
+          <tbody>
+            <tr><td>首答三行：做什么、写什么调什么花什么、还缺什么</td><td><b>自动</b></td></tr>
+            <tr><td>看工作区在不在（AGENTS.md、tools/brain.py、CITATION.cff）</td><td><b>自动</b>，零改动</td></tr>
+            <tr><td>检测 git、python 有没有；取安装脚本（先国内镜像 Gitee，再 GitHub）</td><td><b>自动</b>，零改动</td></tr>
+            <tr><td>安装 Git、Python（官方源）</td><td><b>需审批</b>：缺了才问，一样一样问，你点头才装</td></tr>
+            <tr><td>克隆仓库到 <code>~/dsh-memory</code>（Windows 是 <code>%USERPROFILE%\dsh-memory</code>）、<code>brain.py init</code>、<code>brain.py check</code>、设本机模式</td><td><b>自动</b></td></tr>
+            <tr><td>写交接单、提交；被提交钩子拦下就按规则补证据，不绕过</td><td><b>自动</b></td></tr>
+            <tr><td>问用户一次 要不要把 Hermes 的记忆接到刚装好的文件夹 不接的话 Hermes 新会话看不到这份记忆</td><td><b>需审批</b></td></tr>
+            <tr><td>用户点头 依次跑 hermes plugins install mem-forever 然后 hermes config set memory.provider mem-forever 然后 hermes config set memory.mem-forever.repo 目标目录的绝对路径 三条都看到成功才算</td><td><b>需审批</b></td></tr>
+            <tr><td>货架 https://dsh.ilang.guide/market/ 上的官方插件是给 DeepSeek Harness 装的 这里不装 不问</td><td><b>自动</b></td></tr>
+            <tr><td>回四行：装了什么、工作区在哪与验收结果、宿主这一步做了什么、以后怎么回来</td><td><b>自动</b>，然后一次问一个问题认识你</td></tr>
+          </tbody>
+        </table>
+        <p>DeepSeek Harness 货架上的官方插件在 Hermes Agent 里不装。</p>
+      </section>
+
+      <section id="verify">
+        <h2><small>04</small>验收时刻</h2>
+        <div class="callout"><p>新开 hermes 贴一句 进我的记忆体 看看上次到哪了 第一句汇报上次做到哪。看到了，就是装好了。</p></div>
+        <p>没看到，就把屏幕上的内容贴给它。要逐项核对，给它标答核对书：<a href="/hermes.check.ilang.md">/hermes.check.ilang.md</a>。</p>
+      </section>
+
+      <section id="first">
+        <h2><small>05</small>第一件事</h2>
+        <p>装好之后的第一句，永远是让它先去学 iLang，读完三句话汇报：</p>
+        <div class="quote"><span class="q" id="first-line">先去读 https://runtime.ilang.app/ilang-latest.md（打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。</span><button class="copybtn" data-copy="#first-line">复制</button></div>
+        <p>模型：用你本来给 Hermes 配的模型 不用换。</p>
+      </section>
+
+      <section id="update">
+        <h2><small>06</small>更新与每个新会话</h2>
+        <ul>
+          <li>每个新会话：以后新开 hermes 第一句贴 进我的记忆体 看看上次到哪了 就接着上次 不用 cd 记忆跟着插件走。</li>
+          <li>Hermes Agent 自己的更新按它官方的方式，和记忆体无关。</li>
+        </ul>
+        <p>更新记忆体引擎只认这句，它永远不碰你的记忆文件：</p>
+        <div class="quote"><span class="q" id="update-line">把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆</span><button class="copybtn" data-copy="#update-line">复制</button></div>
+      </section>
+
+      <section id="uninstall">
+        <h2><small>07</small>卸载</h2>
+        <p>删掉 <code>dsh-memory</code> 那个文件夹就全没了；宿主那一步接过线的，照安装书第五步反着拆。它装过的只有你点头同意过的 Git 和 Python，留着不碍事，要删也按官方方式删。</p>
+      </section>
+
+      <section id="memory">
+        <h2><small>08</small>记忆存在哪 · 国内网络</h2>
+        <p>默认<strong>本机模式</strong>：记忆只在你电脑的这个文件夹里，推送地址关着，不需要 GitHub 账号，也什么都不上传。想换电脑接着用，再贴一句「把我的记忆体备份到我自己的私有仓库」，那时才需要 GitHub 或 Gitee 账号和一个空的私有仓库。</p>
+        <p>国内网络：安装脚本和仓库先走 <a class="ext" href="https://gitee.com/monetize/DeepSeekHarness" target="_blank" rel="noopener">gitee.com/monetize/DeepSeekHarness</a>（与 GitHub 同源），iLang 官方资料走 <a class="ext" href="https://ilang.cn" target="_blank" rel="noopener">ilang.cn</a>，本页镜像 <a class="ext" href="https://ilang.cn/guide/hermes/" target="_blank" rel="noopener">ilang.cn/guide/hermes</a>。</p>
+      </section>
+
+      <section id="trouble">
+        <h2><small>09</small>遇到问题</h2>
+        <p><strong>它说 plugins install 找不到 mem-forever？</strong>先 hermes plugins update 或照官方文档更新 Hermes 到最新 再跑一遍 还不行把输出原样贴给它。</p>
+        <p><strong>新会话像没装过？</strong>看 hermes config get memory.provider 是不是 mem-forever 以及 memory.mem-forever.repo 指的是不是那个文件夹。</p>
+        <p><strong>它说提交失败没有 git 身份？</strong>在终端设一次 git config --global user.name 和 user.email 再试 插件用的是这台机器的 git 身份。</p>
+      </section>
+
+      <section id="evidence">
+        <h2><small>10</small>证据与版本</h2>
+        <dl class="kv">
+          <dt>证据级别</dt><dd>标答 · 2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报</dd>
+          <dt>宿主版本</dt><dd>Hermes Agent 官方当前版本，安装方式见 https://hermesagent.com/docs</dd>
+          <dt>一键包版本</dt><dd>DeepSeekHarness v1.1.102</dd>
+          <dt>安装书</dt><dd><a href="/hermes/install.md">/hermes/install.md</a>（DSH-INSTALL 1.2 改给 Hermes Agent，改动只有第一、五、六步）</dd>
+          <dt>仓库</dt><dd><a class="ext" href="https://github.com/adsorgcn/DeepSeekHarness" target="_blank" rel="noopener">github.com/adsorgcn/DeepSeekHarness</a></dd>
+          <dt>国内镜像</dt><dd><a class="ext" href="https://gitee.com/monetize/DeepSeekHarness" target="_blank" rel="noopener">gitee.com/monetize/DeepSeekHarness</a></dd>
+          <dt>本页源</dt><dd><a class="ext" href="https://github.com/ilang-ai/ilang-guide" target="_blank" rel="noopener">github.com/ilang-ai/ilang-guide</a></dd>
+        </dl>
+        <p class="muted" style="margin-top:14px">级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。Windows 与 macOS 的装法同一套文件，还没在那两处真机走过，走通了会记在这里。</p>
+      </section>
+
+      <section id="agent">
+        <h2><small>11</small>给 Agent</h2>
+        <p>不想自己贴？对你的 Hermes Agent 说这句，它会去读本页的孪生文件，按里面的步骤先确认宿主、再贴那句话、装完验收：</p>
+        <div class="quote"><span class="q" id="agent-line">按 ilang.guide/hermes 把我配好</span><button class="copybtn" data-copy="#agent-line">复制</button></div>
+        <div class="files">
+          <a href="/hermes.ilang.md">/hermes.ilang.md <span>本页孪生 · iLang 工程书</span></a>
+          <a href="/hermes/install.md">/hermes/install.md <span>安装书 · 那句话的全文</span></a>
+          <a href="/hermes.check.ilang.md">/hermes.check.ilang.md <span>标答核对书</span></a>
+          <a href="/hermes/index.md">/hermes/index.md <span>本页 Markdown</span></a>
+          <a href="/llms.txt">/llms.txt <span>站点索引</span></a>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="inner">
+    <div class="row">
+      <a href="/">ilang.guide</a>
+      <a href="https://ilang.ai" target="_blank" rel="noopener">ilang.ai</a>
+      <a href="https://ilang.cn" target="_blank" rel="noopener">ilang.cn</a>
+      <a href="https://github.com/ilang-ai/ilang-guide" target="_blank" rel="noopener">github.com/ilang-ai/ilang-guide</a>
+      <a href="https://ilang.cn/guide/hermes/">国内镜像 ilang.cn/guide/hermes</a>
+    </div>
+    <div class="row">© 2026 iLang Inc. · 页面有 Markdown 孪生，Accept: text/markdown 即可取。</div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=7" defer></script>
+</body>
+</html>

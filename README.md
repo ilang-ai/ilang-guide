@@ -8,6 +8,11 @@ The official iLang guide site: how to set iLang up on your agent, one host per p
 
 - 站点：https://ilang.guide
 - 第一个宿主：DeepSeek Harness → https://ilang.guide/dsh/ （孪生 https://ilang.guide/dsh.ilang.md ）
+- 宿主 02：WorkBuddy → https://ilang.guide/workbuddy/ （孪生 https://ilang.guide/workbuddy.ilang.md ）
+- 宿主 03：Claude Code → https://ilang.guide/claude-code/ （孪生 https://ilang.guide/claude-code.ilang.md ，安装书 https://ilang.guide/claude-code/install.md ，标答核对书 https://ilang.guide/claude-code.check.ilang.md ）
+- 宿主 04：Codex → https://ilang.guide/codex/ （孪生 https://ilang.guide/codex.ilang.md ，安装书 https://ilang.guide/codex/install.md ，标答核对书 https://ilang.guide/codex.check.ilang.md ）
+- 宿主 05：Hermes Agent → https://ilang.guide/hermes/ （孪生 https://ilang.guide/hermes.ilang.md ，安装书 https://ilang.guide/hermes/install.md ，标答核对书 https://ilang.guide/hermes.check.ilang.md ）
+- 宿主 06：Gemini CLI → https://ilang.guide/gemini-cli/ （孪生 https://ilang.guide/gemini-cli.ilang.md ，安装书 https://ilang.guide/gemini-cli/install.md ，标答核对书 https://ilang.guide/gemini-cli.check.ilang.md ）
 - 模型索引：https://ilang.guide/llms.txt
 
 ## 一页的结构

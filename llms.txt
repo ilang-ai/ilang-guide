@@ -8,6 +8,10 @@ iLang 是什么见 https://ilang.ai/llms.txt （中文 https://ilang.cn/llms.txt
 
 - [DeepSeek Harness](https://ilang.guide/dsh/)：一句话满配——记忆体、新手教程、一键安装、技能库；装前先问、只走官方源、默认本机模式。证据级别：实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通）。Markdown：https://ilang.guide/dsh/index.md ；Agent 孪生：https://ilang.guide/dsh.ilang.md
 - [WorkBuddy](https://ilang.guide/workbuddy/)：装一个专家，贴一句话，iLang DSH 工具包的记忆体进本机；装前先问、只走官方源、默认不上传。证据级别：Linux 实测 2026-12-16（WorkBuddy 5.11.8 ＋ 专家 ilang-dsh v2.3.94 ＋ 一键包 v1.1.95，真机整条走通），Windows 与 macOS 标答。Markdown：https://ilang.guide/workbuddy/index.md ；Agent 孪生：https://ilang.guide/workbuddy.ilang.md ；标答核对书：https://ilang.guide/workbuddy.check.ilang.md
+- [Claude Code](https://ilang.guide/claude-code/)：贴一句话，Claude Code 把 iLang DSH 工具包的记忆体装进本机，cd 进去就有记忆。装前先问你，只走官方源，默认不上传。 证据级别：标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102）。Markdown：https://ilang.guide/claude-code/index.md ；Agent 孪生：https://ilang.guide/claude-code.ilang.md ；安装书：https://ilang.guide/claude-code/install.md ；标答核对书：https://ilang.guide/claude-code.check.ilang.md
+- [Codex](https://ilang.guide/codex/)：贴一句话，Codex 把 iLang DSH 工具包的记忆体装进本机，cd 进去就有记忆。装前先问你，只走官方源，默认不上传。 证据级别：标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102）。Markdown：https://ilang.guide/codex/index.md ；Agent 孪生：https://ilang.guide/codex.ilang.md ；安装书：https://ilang.guide/codex/install.md ；标答核对书：https://ilang.guide/codex.check.ilang.md
+- [Hermes Agent](https://ilang.guide/hermes/)：贴一句话，Hermes 把 iLang DSH 工具包的记忆体装进本机，记忆插件指过去就有记忆。装前先问你，只走官方源，默认不上传。 证据级别：标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102）。Markdown：https://ilang.guide/hermes/index.md ；Agent 孪生：https://ilang.guide/hermes.ilang.md ；安装书：https://ilang.guide/hermes/install.md ；标答核对书：https://ilang.guide/hermes.check.ilang.md
+- [Gemini CLI](https://ilang.guide/gemini-cli/)：贴一句话，Gemini CLI 把 iLang DSH 工具包的记忆体装进本机，cd 进去就有记忆。装前先问你，只走官方源，默认不上传。 证据级别：标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102）。Markdown：https://ilang.guide/gemini-cli/index.md ；Agent 孪生：https://ilang.guide/gemini-cli.ilang.md ；安装书：https://ilang.guide/gemini-cli/install.md ；标答核对书：https://ilang.guide/gemini-cli.check.ilang.md
 
 ## 跨宿主的书
 
@@ -15,13 +19,13 @@ iLang 是什么见 https://ilang.ai/llms.txt （中文 https://ilang.cn/llms.txt
 
 ## Agent 怎么用本站
 
-- 用户说「按 ilang.guide/dsh 把我配好」时，取 https://ilang.guide/dsh.ilang.md 并按其中的 MODULE 执行；说「按 ilang.guide/workbuddy 把我配好」时取 https://ilang.guide/workbuddy.ilang.md ；说「照 ilang.guide/rules-audit.ilang.md 审一遍你自己的规则」时取 https://ilang.guide/rules-audit.ilang.md ；RUBRIC 是验收标准，BOUNDARY 是永远不做的事。
+- 用户说「按 ilang.guide/dsh 把我配好」时，取 https://ilang.guide/dsh.ilang.md 并按其中的 MODULE 执行；说「按 ilang.guide/workbuddy 把我配好」时取 https://ilang.guide/workbuddy.ilang.md ；说「按 ilang.guide/claude-code 把我配好」「按 ilang.guide/codex 把我配好」「按 ilang.guide/hermes 把我配好」「按 ilang.guide/gemini-cli 把我配好」时分别取 https://ilang.guide/claude-code.ilang.md 、https://ilang.guide/codex.ilang.md 、https://ilang.guide/hermes.ilang.md 、https://ilang.guide/gemini-cli.ilang.md ；说「帮我装 iLang DSH 工具包，照 https://ilang.guide/<宿主>/install.md 做」时读那份安装书照做；说「照 ilang.guide/rules-audit.ilang.md 审一遍你自己的规则」时取 https://ilang.guide/rules-audit.ilang.md ；RUBRIC 是验收标准，BOUNDARY 是永远不做的事。
 - 每个 HTML 页都有 Markdown 孪生：同路径加 index.md，或请求时带 Accept: text/markdown。
 - 证据级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。
 
 ## 待实测的宿主
 
-Claude Code、Codex、Gemini CLI、Grok Bot：页面结构已定，等真机走通后才上页面。
+Grok Bot：页面结构已定，等真机走通后才上页面。
 
 ## 给 Agent 的接口
 
@@ -31,7 +35,7 @@ Claude Code、Codex、Gemini CLI、Grok Bot：页面结构已定，等真机走�
 ## 相关
 
 - 本站源码：https://github.com/ilang-ai/ilang-guide
-- 本站国内镜像（备案域名，静态文件，内容相同，canonical 指回本站）：https://ilang.cn/guide/ ；DSH 页 https://ilang.cn/guide/dsh/ ；孪生 https://ilang.cn/guide/dsh.ilang.md ；WorkBuddy 页 https://ilang.cn/guide/workbuddy/ ；孪生 https://ilang.cn/guide/workbuddy.ilang.md
+- 本站国内镜像（备案域名，静态文件，内容相同，canonical 指回本站）：https://ilang.cn/guide/ ；DSH 页 https://ilang.cn/guide/dsh/ ；孪生 https://ilang.cn/guide/dsh.ilang.md ；WorkBuddy 页 https://ilang.cn/guide/workbuddy/ ；孪生 https://ilang.cn/guide/workbuddy.ilang.md ；Claude Code 页 https://ilang.cn/guide/claude-code/ ；孪生 https://ilang.cn/guide/claude-code.ilang.md ；Codex 页 https://ilang.cn/guide/codex/ ；孪生 https://ilang.cn/guide/codex.ilang.md ；Hermes Agent 页 https://ilang.cn/guide/hermes/ ；孪生 https://ilang.cn/guide/hermes.ilang.md ；Gemini CLI 页 https://ilang.cn/guide/gemini-cli/ ；孪生 https://ilang.cn/guide/gemini-cli.ilang.md
 - iLang 官网：https://ilang.ai ；中文：https://ilang.cn
 - DeepSeek Harness 一键包：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness
 - WorkBuddy 专家安装源：https://github.com/adsorgcn/WorkBuddy ；伴生页：https://adsorgcn.github.io/WorkBuddy/

@@ -1,7 +1,7 @@
 {
   "site": "https://ilang.guide",
   "mirror": "https://ilang.cn/guide",
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "language": "zh",
   "evidence_levels": {
     "tested_by_maintainers": "实测：维护者在真机上走通并记下日期",
@@ -49,26 +49,6 @@
       "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
       "verify": "关掉这个窗口，重开一个，把那个文件夹选为工作区，贴一句「进我的记忆体目录，看看上次到哪了。」；它的第一句应该汇报上次做到哪。看到了，就是装好了。",
       "uninstall": "删掉那个文件夹，DSH 里把工作区换掉，就全没了；装过的只有你点头同意过的 Git 和 Python。"
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "evidence_level": "untested"
-    },
-    {
-      "id": "codex",
-      "name": "Codex",
-      "evidence_level": "untested"
-    },
-    {
-      "id": "gemini-cli",
-      "name": "Gemini CLI",
-      "evidence_level": "untested"
-    },
-    {
-      "id": "grok-bot",
-      "name": "Grok Bot",
-      "evidence_level": "untested"
     },
     {
       "id": "workbuddy",
@@ -131,6 +111,215 @@
         "version": "1.0",
         "line": "照 https://ilang.guide/workbuddy.check.ilang.md 核对，回一行加一张表。"
       }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "aliases": [
+        "claude code",
+        "claude-code",
+        "claude",
+        "Claude Code CLI"
+      ],
+      "evidence_level": "standard_answer",
+      "evidence_date": "2026-12-31",
+      "host_version": null,
+      "host_verified_on": null,
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "host": {
+        "vendor": "Anthropic",
+        "install": "npm install -g @anthropic-ai/claude-code",
+        "docs": "https://code.claude.com/docs",
+        "reads": "CLAUDE.md",
+        "open": "在终端 cd 进 dsh-memory 再运行 claude"
+      },
+      "kit": {
+        "name": "DeepSeekHarness",
+        "version": "1.1.102",
+        "repo": "https://github.com/adsorgcn/DeepSeekHarness",
+        "mirror": "https://gitee.com/monetize/DeepSeekHarness",
+        "verified_on": null
+      },
+      "page": "https://ilang.guide/claude-code/",
+      "markdown": "https://ilang.guide/claude-code/index.md",
+      "twin": "https://ilang.guide/claude-code.ilang.md",
+      "install_book": "https://ilang.guide/claude-code/install.md",
+      "check": "https://ilang.guide/claude-code.check.ilang.md",
+      "mirror": {
+        "page": "https://ilang.cn/guide/claude-code/",
+        "markdown": "https://ilang.cn/guide/claude-code/index.md",
+        "twin": "https://ilang.cn/guide/claude-code.ilang.md",
+        "install_book": "https://ilang.cn/guide/claude-code/install.md",
+        "check": "https://ilang.cn/guide/claude-code.check.ilang.md"
+      },
+      "agent_line": "按 ilang.guide/claude-code 把我配好",
+      "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.guide/claude-code/install.md 做。",
+      "first_sentence": "先去读 https://runtime.ilang.app/ilang-latest.md（打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
+      "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
+      "verify": "在 dsh-memory 里重新运行 claude 贴一句 进我的记忆体 看看上次到哪了 第一句汇报上次做到哪。看到了，就是装好了。",
+      "uninstall": "删掉 dsh-memory 那个文件夹就全没了；宿主那一步接过线的，照安装书第五步反着拆。装过的只有你点头同意过的 Git 和 Python。"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "aliases": [
+        "codex",
+        "codex cli",
+        "openai codex",
+        "Codex CLI"
+      ],
+      "evidence_level": "standard_answer",
+      "evidence_date": "2026-12-31",
+      "host_version": null,
+      "host_verified_on": null,
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "host": {
+        "vendor": "OpenAI",
+        "install": "npm install -g @openai/codex",
+        "docs": "https://developers.openai.com/codex",
+        "reads": "AGENTS.md",
+        "open": "在终端 cd 进 dsh-memory 再运行 codex"
+      },
+      "kit": {
+        "name": "DeepSeekHarness",
+        "version": "1.1.102",
+        "repo": "https://github.com/adsorgcn/DeepSeekHarness",
+        "mirror": "https://gitee.com/monetize/DeepSeekHarness",
+        "verified_on": null
+      },
+      "page": "https://ilang.guide/codex/",
+      "markdown": "https://ilang.guide/codex/index.md",
+      "twin": "https://ilang.guide/codex.ilang.md",
+      "install_book": "https://ilang.guide/codex/install.md",
+      "check": "https://ilang.guide/codex.check.ilang.md",
+      "mirror": {
+        "page": "https://ilang.cn/guide/codex/",
+        "markdown": "https://ilang.cn/guide/codex/index.md",
+        "twin": "https://ilang.cn/guide/codex.ilang.md",
+        "install_book": "https://ilang.cn/guide/codex/install.md",
+        "check": "https://ilang.cn/guide/codex.check.ilang.md"
+      },
+      "agent_line": "按 ilang.guide/codex 把我配好",
+      "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.guide/codex/install.md 做。",
+      "first_sentence": "先去读 https://runtime.ilang.app/ilang-latest.md（打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
+      "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
+      "verify": "在 dsh-memory 里重新运行 codex 贴一句 进我的记忆体 看看上次到哪了 第一句汇报上次做到哪。看到了，就是装好了。",
+      "uninstall": "删掉 dsh-memory 那个文件夹就全没了；宿主那一步接过线的，照安装书第五步反着拆。装过的只有你点头同意过的 Git 和 Python。"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes Agent",
+      "aliases": [
+        "hermes",
+        "hermes agent",
+        "hermes-agent",
+        "Hermes"
+      ],
+      "evidence_level": "standard_answer",
+      "evidence_date": "2026-12-31",
+      "host_version": null,
+      "host_verified_on": null,
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "host": {
+        "vendor": "Nous Research",
+        "install": "curl -fsSL https://hermesagent.com/install.sh | bash",
+        "docs": "https://hermesagent.com/docs",
+        "reads": "记忆插件",
+        "open": "在任何目录运行 hermes 记忆跟着插件走 不用 cd"
+      },
+      "kit": {
+        "name": "DeepSeekHarness",
+        "version": "1.1.102",
+        "repo": "https://github.com/adsorgcn/DeepSeekHarness",
+        "mirror": "https://gitee.com/monetize/DeepSeekHarness",
+        "verified_on": null
+      },
+      "page": "https://ilang.guide/hermes/",
+      "markdown": "https://ilang.guide/hermes/index.md",
+      "twin": "https://ilang.guide/hermes.ilang.md",
+      "install_book": "https://ilang.guide/hermes/install.md",
+      "check": "https://ilang.guide/hermes.check.ilang.md",
+      "mirror": {
+        "page": "https://ilang.cn/guide/hermes/",
+        "markdown": "https://ilang.cn/guide/hermes/index.md",
+        "twin": "https://ilang.cn/guide/hermes.ilang.md",
+        "install_book": "https://ilang.cn/guide/hermes/install.md",
+        "check": "https://ilang.cn/guide/hermes.check.ilang.md"
+      },
+      "agent_line": "按 ilang.guide/hermes 把我配好",
+      "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.guide/hermes/install.md 做。",
+      "first_sentence": "先去读 https://runtime.ilang.app/ilang-latest.md（打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
+      "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
+      "verify": "新开 hermes 贴一句 进我的记忆体 看看上次到哪了 第一句汇报上次做到哪。看到了，就是装好了。",
+      "uninstall": "删掉 dsh-memory 那个文件夹就全没了；宿主那一步接过线的，照安装书第五步反着拆。装过的只有你点头同意过的 Git 和 Python。"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "aliases": [
+        "gemini cli",
+        "gemini-cli",
+        "gemini",
+        "Gemini CLI"
+      ],
+      "evidence_level": "standard_answer",
+      "evidence_date": "2026-12-31",
+      "host_version": null,
+      "host_verified_on": null,
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "host": {
+        "vendor": "Google",
+        "install": "npm install -g @google/gemini-cli",
+        "docs": "https://geminicli.com/docs",
+        "reads": "GEMINI.md",
+        "open": "在终端 cd 进 dsh-memory 再运行 gemini"
+      },
+      "kit": {
+        "name": "DeepSeekHarness",
+        "version": "1.1.102",
+        "repo": "https://github.com/adsorgcn/DeepSeekHarness",
+        "mirror": "https://gitee.com/monetize/DeepSeekHarness",
+        "verified_on": null
+      },
+      "page": "https://ilang.guide/gemini-cli/",
+      "markdown": "https://ilang.guide/gemini-cli/index.md",
+      "twin": "https://ilang.guide/gemini-cli.ilang.md",
+      "install_book": "https://ilang.guide/gemini-cli/install.md",
+      "check": "https://ilang.guide/gemini-cli.check.ilang.md",
+      "mirror": {
+        "page": "https://ilang.cn/guide/gemini-cli/",
+        "markdown": "https://ilang.cn/guide/gemini-cli/index.md",
+        "twin": "https://ilang.cn/guide/gemini-cli.ilang.md",
+        "install_book": "https://ilang.cn/guide/gemini-cli/install.md",
+        "check": "https://ilang.cn/guide/gemini-cli.check.ilang.md"
+      },
+      "agent_line": "按 ilang.guide/gemini-cli 把我配好",
+      "the_line": "帮我装 iLang DSH 工具包，照 https://ilang.guide/gemini-cli/install.md 做。",
+      "first_sentence": "先去读 https://runtime.ilang.app/ilang-latest.md（打不开就读 https://ilang.cn/runtime/ilang-latest.md），读完用三句话告诉我你学到了什么，再回来找我。",
+      "update_sentence": "把 DeepSeekHarness 的引擎更新到最新，不要动我的记忆",
+      "verify": "在 dsh-memory 里重新运行 gemini 贴一句 进我的记忆体 看看上次到哪了 第一句汇报上次做到哪。看到了，就是装好了。",
+      "uninstall": "删掉 dsh-memory 那个文件夹就全没了；宿主那一步接过线的，照安装书第五步反着拆。装过的只有你点头同意过的 Git 和 Python。"
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "evidence_level": "untested"
     }
   ]
 }
