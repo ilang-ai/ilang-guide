@@ -121,10 +121,10 @@
         "claude",
         "Claude Code CLI"
       ],
-      "evidence_level": "standard_answer",
+      "evidence_level": "tested_by_maintainers",
       "evidence_date": "2026-12-31",
-      "host_version": null,
-      "host_verified_on": null,
+      "host_version": "Claude Code 2.1.327（Linux，模型 claude-sonnet-5-5）",
+      "host_verified_on": "2026-12-31",
       "platforms": [
         "windows",
         "macos",
@@ -142,7 +142,7 @@
         "version": "1.1.102",
         "repo": "https://github.com/adsorgcn/DeepSeekHarness",
         "mirror": "https://gitee.com/monetize/DeepSeekHarness",
-        "verified_on": null
+        "verified_on": "2026-12-31"
       },
       "page": "https://ilang.guide/claude-code/",
       "markdown": "https://ilang.guide/claude-code/index.md",
@@ -172,10 +172,10 @@
         "openai codex",
         "Codex CLI"
       ],
-      "evidence_level": "standard_answer",
+      "evidence_level": "tested_by_maintainers",
       "evidence_date": "2026-12-31",
-      "host_version": null,
-      "host_verified_on": null,
+      "host_version": "Codex CLI 0.180.0（Linux，模型 gpt-6.3-astra）",
+      "host_verified_on": "2026-12-31",
       "platforms": [
         "windows",
         "macos",
@@ -193,7 +193,7 @@
         "version": "1.1.102",
         "repo": "https://github.com/adsorgcn/DeepSeekHarness",
         "mirror": "https://gitee.com/monetize/DeepSeekHarness",
-        "verified_on": null
+        "verified_on": "2026-12-31"
       },
       "page": "https://ilang.guide/codex/",
       "markdown": "https://ilang.guide/codex/index.md",
@@ -223,10 +223,10 @@
         "hermes-agent",
         "Hermes"
       ],
-      "evidence_level": "standard_answer",
+      "evidence_level": "tested_by_maintainers",
       "evidence_date": "2026-12-31",
-      "host_version": null,
-      "host_verified_on": null,
+      "host_version": "Hermes Agent 1.1.2（Linux，模型 deepseek-flash 走 custom 提供方）",
+      "host_verified_on": "2026-12-31",
       "platforms": [
         "windows",
         "macos",
@@ -244,7 +244,7 @@
         "version": "1.1.102",
         "repo": "https://github.com/adsorgcn/DeepSeekHarness",
         "mirror": "https://gitee.com/monetize/DeepSeekHarness",
-        "verified_on": null
+        "verified_on": "2026-12-31"
       },
       "page": "https://ilang.guide/hermes/",
       "markdown": "https://ilang.guide/hermes/index.md",
@@ -276,7 +276,7 @@
       ],
       "evidence_level": "standard_answer",
       "evidence_date": "2026-12-31",
-      "host_version": null,
+      "host_version": "Gemini CLI 0.74.1（维护者 Linux 机上 headless 请求报 fetch failed，没走到安装链）",
       "host_verified_on": null,
       "platforms": [
         "windows",

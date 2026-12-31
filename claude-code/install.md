@@ -13,6 +13,7 @@
   T:国内用户 GitHub 时常不通 gitee 镜像三网都快 和 GitHub 同源 先走它 owner 2026-11-19 定 镜像的权重排前面
   T:Linux 和 macOS 上命令是 python3 Windows 是 python 书里写 python 的地方照系统换
   T:Claude Code 不是 DeepSeek Harness 没有它的插件系统 原书第五步装官方插件在这里不做 Claude Code 打开哪个文件夹 就自动读那个文件夹里的 CLAUDE.md 工具包自带这个文件
+  T:Claude Code 的规矩是提交前问用户一次 问完用户点头就写交接单并提交 不要因为还没点头就把这一步丢掉 四行回包里写明等点头
 
 ::STATE{@USER, role:decision_maker, is:在 Claude Code 里贴了那一句的人 可能什么都不懂, does:每次你问装不装时点头或摇头, never:自己敲命令 自己找软件}
 ::STATE{@AGENT, role:你 Claude Code, has:跑命令 读文件 写文件 取网页, does:按这页一步一步做 缺什么先问再装 卡住自己修, never:没问过就装任何软件 从非官方源装 把用户的密码或钥匙写进任何文件}

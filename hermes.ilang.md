@@ -6,7 +6,7 @@
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@HERMES_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/hermes/, twin:https://ilang.guide/hermes.ilang.md, check:https://ilang.guide/hermes.check.ilang.md, host:Hermes Agent, evidence:标答 2026-12-31 标答 未真机}
+::STATE{@PAGE, url:https://ilang.guide/hermes/, twin:https://ilang.guide/hermes.ilang.md, check:https://ilang.guide/hermes.check.ilang.md, host:Hermes Agent, evidence:实测 2026-12-31 Hermes Agent 1.1.2 Linux 模型 deepseek-flash 安装链 79 秒含写交接单提交 接线 27 秒装 mem-forever 插件 3.4.1 新会话第一句汇报上次到哪 34 秒}
 ::STATE{@HOST, name:Hermes Agent, install:curl -fsSL https://hermesagent.com/install.sh | bash, docs:https://hermesagent.com/docs, reads:记忆插件, open:在任何目录运行 hermes 记忆跟着插件走 不用 cd, perm:它自己会跑命令 第一次装东西问你的时候点头, model:用你本来给 Hermes 配的模型 不用换}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, version:1.1.102, book:https://ilang.guide/hermes/install.md, book_cn:https://ilang.cn/guide/hermes/install.md, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}

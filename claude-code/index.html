@@ -61,8 +61,8 @@
         <h1 class="h-big">一句话，<br>把 Claude Code 配上记忆体。</h1>
         <p class="h-sub">在终端里对 Claude Code 贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。以后 cd 进那个文件夹运行 claude，它自动读到 CLAUDE.md，第一句汇报上次做到哪。装前先问你，软件只从官方源装，默认什么都不上传。</p>
         <div class="metas">
-          <span>标答 2026-12-31 · 等真机</span>
-          <span>Claude Code 官方当前版本</span>
+          <span class="ok">实测 2026-12-31 整条走通</span>
+          <span>Claude Code 2.1.327（Linux，模型 claude-sonnet-5-5）</span>
           <span>一键包 v1.1.102</span>
           <span>Windows · macOS · Linux</span>
         </div>
@@ -92,7 +92,7 @@
             <tr><td>检测 git、python 有没有；取安装脚本（先国内镜像 Gitee，再 GitHub）</td><td><b>自动</b>，零改动</td></tr>
             <tr><td>安装 Git、Python（官方源）</td><td><b>需审批</b>：缺了才问，一样一样问，你点头才装</td></tr>
             <tr><td>克隆仓库到 <code>~/dsh-memory</code>（Windows 是 <code>%USERPROFILE%\dsh-memory</code>）、<code>brain.py init</code>、<code>brain.py check</code>、设本机模式</td><td><b>自动</b></td></tr>
-            <tr><td>写交接单、提交；被提交钩子拦下就按规则补证据，不绕过</td><td><b>自动</b></td></tr>
+            <tr><td>写交接单、提交；被提交钩子拦下就按规则补证据，不绕过</td><td><b>需审批</b>：它会问一次要不要提交，说好就行</td></tr>
             <tr><td>问用户一次 要不要把 Claude Code 接到这个记忆体 接了它自己的自动记忆就落在工具包的 memory 目录里 不接也能用 因为 CLAUDE.md 就在文件夹里</td><td><b>需审批</b></td></tr>
             <tr><td>用户点头 先在目标目录跑 python -X utf8 tools/brain.py install --dry-run 把它要改的几行原样给用户看 全是 skip 或 copy 才去掉 --dry-run 再跑一次 出现 STOP 就停下把那行给用户 不改他已有的文件</td><td><b>需审批</b></td></tr>
             <tr><td>官方插件一句说明 货架上的插件是给 DeepSeek Harness 装的 这里不装 Claude Code 自己的插件系统要用户亲自在会话里敲 /plugin marketplace add adsorgcn/DeepSeekHarness 再 /plugin install mem-forever@ilang-plugins 才有会话开始与结束的自动记忆钩子 你告诉他这两句 不替他敲</td><td><b>自动</b></td></tr>
@@ -140,6 +140,7 @@
         <h2><small>09</small>遇到问题</h2>
         <p><strong>它说没有权限跑命令？</strong>弹出来的 Allow 点一下 或者用 claude 启动时选 accept edits 再贴一遍。</p>
         <p><strong>它说 python 命令不存在？</strong>Linux 和 macOS 上叫 python3 让它换成 python3 再跑 不用装东西。</p>
+        <p><strong>它装完问要不要提交？</strong>说好 它才写交接单并提交 这是 Claude Code 自己的规矩 不替你提交 实测三次都停在这一问 点头后一次过。</p>
         <p><strong>新开的 claude 像没装过？</strong>多半不在那个文件夹里 先 cd 进 dsh-memory 再运行 claude 它读的是当前文件夹的 CLAUDE.md。</p>
         <p><strong>它说提交被钩子拦下？</strong>那是记忆体自带的审查钩子在工作 它会按规则补上证据再提交 不绕过 真卡住把屏幕上的内容原样贴给它。</p>
       </section>
@@ -147,8 +148,8 @@
       <section id="evidence">
         <h2><small>10</small>证据与版本</h2>
         <dl class="kv">
-          <dt>证据级别</dt><dd>标答 · 2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报</dd>
-          <dt>宿主版本</dt><dd>Claude Code 官方当前版本，安装方式见 https://code.claude.com/docs</dd>
+          <dt>证据级别</dt><dd>实测 · 2026-12-31 维护者真机整条走通（Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪）</dd>
+          <dt>宿主版本</dt><dd>Claude Code 2.1.327（Linux，模型 claude-sonnet-5-5）</dd>
           <dt>一键包版本</dt><dd>DeepSeekHarness v1.1.102</dd>
           <dt>安装书</dt><dd><a href="/claude-code/install.md">/claude-code/install.md</a>（DSH-INSTALL 1.2 改给 Claude Code，改动只有第一、五、六步）</dd>
           <dt>仓库</dt><dd><a class="ext" href="https://github.com/adsorgcn/DeepSeekHarness" target="_blank" rel="noopener">github.com/adsorgcn/DeepSeekHarness</a></dd>

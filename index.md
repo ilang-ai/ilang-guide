@@ -18,9 +18,9 @@ iLang 官方指导站：怎么在你的 Agent 上用 iLang。一个宿主一页�
 |---|---|---|
 | DeepSeek Harness | 实测 2026-12-04（DSH 0.2.2-rc.5 ＋ 一键包 v1.1.68，本机整条走通） | https://ilang.guide/dsh/ |
 | WorkBuddy | Linux 实测 2026-12-16（WorkBuddy 5.11.8 ＋ 专家 ilang-dsh v2.3.94 ＋ 一键包 v1.1.95），Windows 与 macOS 标答 | https://ilang.guide/workbuddy/ |
-| Claude Code | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/claude-code/ |
-| Codex | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/codex/ |
-| Hermes Agent | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/hermes/ |
+| Claude Code | Linux 实测 2026-12-31（Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/claude-code/ |
+| Codex | Linux 实测 2026-12-31（Codex CLI 0.180.0 Linux 模型 gpt-6.3-astra 安装链 59 秒含写交接单提交 新会话第一句汇报已完成 下一步 待核实 23 秒，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/codex/ |
+| Hermes Agent | Linux 实测 2026-12-31（Hermes Agent 1.1.2 Linux 模型 deepseek-flash 安装链 79 秒含写交接单提交 接线 27 秒装 mem-forever 插件 3.4.1 新会话第一句汇报上次到哪 34 秒，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/hermes/ |
 | Gemini CLI | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/gemini-cli/ |
 | Grok Bot | 待实测 | — |
 

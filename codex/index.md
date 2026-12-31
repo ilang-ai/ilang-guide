@@ -1,6 +1,6 @@
 # Codex：一句话，把 Codex 配上记忆体
 
-证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
+证据级别：实测。2026-12-31 维护者在真机上整条走通：Codex CLI 0.180.0 Linux 模型 gpt-6.3-astra 安装链 59 秒含写交接单提交 新会话第一句汇报已完成 下一步 待核实 23 秒。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
 
 在终端里对 Codex 贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。以后 cd 进那个文件夹运行 codex，它自动读到 AGENTS.md，第一句汇报上次做到哪。装前先问你，软件只从官方源装，默认什么都不上传。
 
@@ -69,8 +69,8 @@ DeepSeek Harness 货架上的官方插件在 Codex 里不装。
 
 ## 10 证据与版本
 
-- 证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。
-- 宿主版本：Codex 官方当前版本，安装方式见 https://developers.openai.com/codex
+- 证据级别：实测。2026-12-31 维护者在真机上整条走通：Codex CLI 0.180.0 Linux 模型 gpt-6.3-astra 安装链 59 秒含写交接单提交 新会话第一句汇报已完成 下一步 待核实 23 秒。
+- 宿主版本：Codex CLI 0.180.0（Linux，模型 gpt-6.3-astra）
 - 一键包版本：DeepSeekHarness v1.1.102
 - 安装书：https://ilang.guide/codex/install.md （DSH-INSTALL 1.2 改给 Codex，改动只有第一、五、六步）
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness

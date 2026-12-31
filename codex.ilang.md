@@ -6,7 +6,7 @@
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@CODEX_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/codex/, twin:https://ilang.guide/codex.ilang.md, check:https://ilang.guide/codex.check.ilang.md, host:Codex, evidence:标答 2026-12-31 标答 未真机}
+::STATE{@PAGE, url:https://ilang.guide/codex/, twin:https://ilang.guide/codex.ilang.md, check:https://ilang.guide/codex.check.ilang.md, host:Codex, evidence:实测 2026-12-31 Codex CLI 0.180.0 Linux 模型 gpt-6.3-astra 安装链 59 秒含写交接单提交 新会话第一句汇报已完成 下一步 待核实 23 秒}
 ::STATE{@HOST, name:Codex, install:npm install -g @openai/codex, docs:https://developers.openai.com/codex, reads:AGENTS.md, open:在终端 cd 进 dsh-memory 再运行 codex, perm:它跑脚本要联网和写文件 问你的时候点头 不要改它的全局设置, model:用你本来的 Codex 登录或 API 密钥 不用换模型}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, version:1.1.102, book:https://ilang.guide/codex/install.md, book_cn:https://ilang.cn/guide/codex/install.md, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}

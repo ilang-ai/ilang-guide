@@ -7,7 +7,7 @@
 [FROM:@ILANG][TO:@USER_SIDE_AGENT][STATUS:active][SUPERSEDES:none]
 
 ::FACT{what_this_is|conf:confirmed}
-  T:这是标答 不是实测记录 标答 未真机 Windows 与 macOS 没有真机 走的是本书
+  T:这是标答 不是实测记录 Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪 Windows 与 macOS 没有真机 走的是本书
   T:本书的用法 用户端的 AI 装完 iLang DSH 工具包之后 拿本书当尺 逐项对照 对得上就过 对不上自己修到对 修不动把 FALLBACK 里对应那行原样给用户
   T:owner 2026-12-17 定的模式 我们有的多测 测不动的不花时间验 给标答 用户端自验 不同处就是用户回报
   T:本书也是一道题 用户端的 AI 能从安装书走到本书的 RUBRIC 就是学会了 iLang
@@ -15,7 +15,7 @@
 ::STATE{@USER, role:decision_maker, does:看本书给他看的那几行 点头或摇头, never:自己敲命令}
 ::STATE{@AGENT, role:用户端的 AI 装完工具包的那一个 这里是 Claude Code, has:跑命令 读文件 写文件, does:逐项对照 不过的自己修 修完再对 最后按 REPORT 回, never:把不过的项报成过 把没看到的说成看到了}
 ::STATE{@HOST, name:Claude Code, reads:CLAUDE.md, open:在终端 cd 进 dsh-memory 再运行 claude, resume_line:进我的记忆体 看看上次到哪了}
-::STATE{@EXPECT_LINUX, target:~/dsh-memory, script:bootstrap.sh, run:bash bootstrap.sh 加 -Install -Yes 执行, packages:发行版自带的包管理器 没有就给官方下载链接, verified:标答 未真机}
+::STATE{@EXPECT_LINUX, target:~/dsh-memory, script:bootstrap.sh, run:bash bootstrap.sh 加 -Install -Yes 执行, packages:发行版自带的包管理器 没有就给官方下载链接, verified:Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪}
 ::STATE{@EXPECT_MACOS, target:~/dsh-memory, script:bootstrap.sh, run:bash bootstrap.sh 加 -Install -Yes 执行, packages:brew 官方包 git 与 python 没有 brew 就给 git-scm.com 与 python.org 的官方下载链接, verified:标答 未真机}
 ::STATE{@EXPECT_WINDOWS, target:%USERPROFILE%\dsh-memory, script:bootstrap.ps1, run:powershell -ExecutionPolicy Bypass -File bootstrap.ps1 加 -Install -Yes 执行 目录另指加 -TargetDir, packages:winget 官方包 Git.Git 与 Python.Python.3.12 没有 winget 就给官方下载链接, python_cmd:python 不是 python3, verified:标答 未真机}
 ::STATE{@SOURCES, mirror_raw:https://gitee.com/monetize/DeepSeekHarness/raw/main/, raw:https://raw.githubusercontent.com/adsorgcn/DeepSeekHarness/main/, book:https://ilang.guide/claude-code/install.md, book_cn:https://ilang.cn/guide/claude-code/install.md, host_page:https://ilang.guide/claude-code/, host_page_cn:https://ilang.cn/guide/claude-code/}

@@ -1,6 +1,6 @@
 # Claude Code：一句话，把 Claude Code 配上记忆体
 
-证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
+证据级别：实测。2026-12-31 维护者在真机上整条走通：Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
 
 在终端里对 Claude Code 贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。以后 cd 进那个文件夹运行 claude，它自动读到 CLAUDE.md，第一句汇报上次做到哪。装前先问你，软件只从官方源装，默认什么都不上传。
 
@@ -29,7 +29,7 @@ Claude Code 要先装好、能在终端里跑命令。官方安装方式：`npm 
 | 检测 git、python；取安装脚本（先 Gitee 镜像，再 GitHub） | 自动，零改动 |
 | 安装 Git、Python（官方源） | 需审批：缺了才问，你点头才装 |
 | 克隆到 ~/dsh-memory（Windows 是 %USERPROFILE%\dsh-memory）、brain.py init、brain.py check、设本机模式 | 自动 |
-| 写交接单、提交；被钩子拦下就补证据，不绕过 | 自动 |
+| 写交接单、提交；被钩子拦下就补证据，不绕过 | 需审批：它会问一次要不要提交，说好就行 |
 | 问用户一次 要不要把 Claude Code 接到这个记忆体 接了它自己的自动记忆就落在工具包的 memory 目录里 不接也能用 因为 CLAUDE.md 就在文件夹里 | 需审批 |
 | 用户点头 先在目标目录跑 python -X utf8 tools/brain.py install --dry-run 把它要改的几行原样给用户看 全是 skip 或 copy 才去掉 --dry-run 再跑一次 出现 STOP 就停下把那行给用户 不改他已有的文件 | 需审批 |
 | 官方插件一句说明 货架上的插件是给 DeepSeek Harness 装的 这里不装 Claude Code 自己的插件系统要用户亲自在会话里敲 /plugin marketplace add adsorgcn/DeepSeekHarness 再 /plugin install mem-forever@ilang-plugins 才有会话开始与结束的自动记忆钩子 你告诉他这两句 不替他敲 | 自动 |
@@ -65,13 +65,14 @@ DeepSeek Harness 货架上的官方插件在 Claude Code 里不装。
 
 - 它说没有权限跑命令：弹出来的 Allow 点一下 或者用 claude 启动时选 accept edits 再贴一遍。
 - 它说 python 命令不存在：Linux 和 macOS 上叫 python3 让它换成 python3 再跑 不用装东西。
+- 它装完问要不要提交：说好 它才写交接单并提交 这是 Claude Code 自己的规矩 不替你提交 实测三次都停在这一问 点头后一次过。
 - 新开的 claude 像没装过：多半不在那个文件夹里 先 cd 进 dsh-memory 再运行 claude 它读的是当前文件夹的 CLAUDE.md。
 - 它说提交被钩子拦下：那是记忆体自带的审查钩子在工作 它会按规则补上证据再提交 不绕过 真卡住把屏幕上的内容原样贴给它。
 
 ## 10 证据与版本
 
-- 证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。
-- 宿主版本：Claude Code 官方当前版本，安装方式见 https://code.claude.com/docs
+- 证据级别：实测。2026-12-31 维护者在真机上整条走通：Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪。
+- 宿主版本：Claude Code 2.1.327（Linux，模型 claude-sonnet-5-5）
 - 一键包版本：DeepSeekHarness v1.1.102
 - 安装书：https://ilang.guide/claude-code/install.md （DSH-INSTALL 1.2 改给 Claude Code，改动只有第一、五、六步）
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness

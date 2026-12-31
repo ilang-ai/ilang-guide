@@ -6,7 +6,7 @@
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@CLAUDE_CODE_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/claude-code/, twin:https://ilang.guide/claude-code.ilang.md, check:https://ilang.guide/claude-code.check.ilang.md, host:Claude Code, evidence:标答 2026-12-31 标答 未真机}
+::STATE{@PAGE, url:https://ilang.guide/claude-code/, twin:https://ilang.guide/claude-code.ilang.md, check:https://ilang.guide/claude-code.check.ilang.md, host:Claude Code, evidence:实测 2026-12-31 Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪}
 ::STATE{@HOST, name:Claude Code, install:npm install -g @anthropic-ai/claude-code, docs:https://code.claude.com/docs, reads:CLAUDE.md, open:在终端 cd 进 dsh-memory 再运行 claude, perm:它每次要跑命令或写文件会弹一次 Allow 点一下就行 或开会话时选 accept edits, model:用你本来的 Claude Code 套餐或 API 密钥 不用换模型}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, version:1.1.102, book:https://ilang.guide/claude-code/install.md, book_cn:https://ilang.cn/guide/claude-code/install.md, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}
