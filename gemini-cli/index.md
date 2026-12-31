@@ -1,6 +1,6 @@
 # Gemini CLI：一句话，把 Gemini CLI 配上记忆体
 
-证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
+证据级别：实测。2026-12-31 维护者在真机上整条走通：Gemini CLI 0.74.1 Linux 模型 gemini-3.8-flash 安装链约 100 秒含写交接单提交 末尾撞了每分钟 token 配额没回四行 新会话第一句汇报上次 63 秒 无人值守要信任目录并放行命令 交互用的人点允许就行。 一键包 DeepSeekHarness v1.1.102。Windows、macOS、Linux 同一套文件。
 
 在终端里对 Gemini CLI 贴一句话。它把 iLang DSH 工具包的记忆体装进你电脑的一个文件夹：画像、一文件一记忆、交接单、账本。以后 cd 进那个文件夹运行 gemini，它自动读到 GEMINI.md，第一句汇报上次做到哪。装前先问你，软件只从官方源装，默认什么都不上传。
 
@@ -63,14 +63,16 @@ DeepSeek Harness 货架上的官方插件在 Gemini CLI 里不装。
 ## 09 遇到问题
 
 - 它问要不要信任这个文件夹：选信任 Gemini CLI 不信任的目录里不跑命令 无人值守的机器设环境变量 GEMINI_CLI_TRUST_WORKSPACE=true。
+- 无人值守跑它一直说命令被策略拒绝：它的策略引擎在没有人的时候把要确认的命令当拒绝 在 ~/.gemini/policies/ 下放一个 .toml 放行 run_shell_command 并允许重定向与命令替换 有人在的时候不用管 点允许就行。
+- 目标目录要在它的工作区里：它只在启动目录和子目录里动文件 在家目录启动 dsh-memory 就在里面 别在别的目录启动再指到外面。
 - 它每一步都问要不要允许：正常 点允许 或者启动时加 --approval-mode auto_edit 跑命令还是会问 这是它的规矩。
 - 新开的 gemini 像没装过：多半不在那个文件夹里 先 cd 进 dsh-memory 再运行 gemini 它读的是当前文件夹的 GEMINI.md 底栏会显示读到了几个 context 文件。
 - 它说提交被钩子拦下：那是记忆体自带的审查钩子在工作 它会按规则补上证据再提交 不绕过 真卡住把屏幕上的内容原样贴给它。
 
 ## 10 证据与版本
 
-- 证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。
-- 宿主版本：Gemini CLI 0.74.1（维护者 Linux 机上没走到安装链：先是 headless 请求报 fetch failed，换到免费层钥匙后每天 20 次的配额被探针用光）
+- 证据级别：实测。2026-12-31 维护者在真机上整条走通：Gemini CLI 0.74.1 Linux 模型 gemini-3.8-flash 安装链约 100 秒含写交接单提交 末尾撞了每分钟 token 配额没回四行 新会话第一句汇报上次 63 秒 无人值守要信任目录并放行命令 交互用的人点允许就行。
+- 宿主版本：Gemini CLI 0.74.1（Linux，模型 gemini-3.8-flash）
 - 一键包版本：DeepSeekHarness v1.1.102
 - 安装书：https://ilang.guide/gemini-cli/install.md （DSH-INSTALL 1.2 改给 Gemini CLI，改动只有第一、五、六步）
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness

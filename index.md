@@ -21,7 +21,7 @@ iLang 官方指导站：怎么在你的 Agent 上用 iLang。一个宿主一页�
 | Claude Code | Linux 实测 2026-12-31（Claude Code 2.1.327 Linux 模型 claude-sonnet-5-5 安装链 84 秒 提交前它问一次 点头后写交接单并提交 新窗口第一句汇报上次做到哪，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/claude-code/ |
 | Codex | Linux 实测 2026-12-31（Codex CLI 0.180.0 Linux 模型 gpt-6.3-astra 安装链 59 秒含写交接单提交 新会话第一句汇报已完成 下一步 待核实 23 秒，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/codex/ |
 | Hermes Agent | Linux 实测 2026-12-31（Hermes Agent 1.1.2 Linux 模型 deepseek-flash 安装链 79 秒含写交接单提交 接线 27 秒装 mem-forever 插件 3.4.1 新会话第一句汇报上次到哪 34 秒，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/hermes/ |
-| Gemini CLI | 标答 2026-12-31（我们给标答和验收尺，用户端的 AI 对照自验自修；一键包 v1.1.102） | https://ilang.guide/gemini-cli/ |
+| Gemini CLI | Linux 实测 2026-12-31（Gemini CLI 0.74.1 Linux 模型 gemini-3.8-flash 安装链约 100 秒含写交接单提交 末尾撞了每分钟 token 配额没回四行 新会话第一句汇报上次 63 秒 无人值守要信任目录并放行命令 交互用的人点允许就行，一键包 v1.1.102，真机整条走通），Windows 与 macOS 标答 | https://ilang.guide/gemini-cli/ |
 | Grok Bot | 待实测 | — |
 
 证据级别四档：实测（维护者真机走通并记日期）、标答（我们给标答和验收尺，用户端的 AI 对照自验自修，不同处即用户回报）、用户回报（真实用户走通）、待实测（没人走通，不写「已适配」）。

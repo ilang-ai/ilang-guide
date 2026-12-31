@@ -6,7 +6,7 @@
 [LANG:zh]
 [FROM:@ILANG_GUIDE][TO:@GEMINI_CLI_AGENT][STATUS:active][SUPERSEDES:none]
 
-::STATE{@PAGE, url:https://ilang.guide/gemini-cli/, twin:https://ilang.guide/gemini-cli.ilang.md, check:https://ilang.guide/gemini-cli.check.ilang.md, host:Gemini CLI, evidence:标答 2026-12-31 维护者 2026-12-31 在 Linux 上装了 Gemini CLI 0.74.1 没走到安装链 先是 headless 请求报 fetch failed 同机 curl 与 node 直连都通 换免费层钥匙后 gemini-3.8-flash 每天 20 次的免费配额被探针用光 本页按标答给 配额重置后再跑}
+::STATE{@PAGE, url:https://ilang.guide/gemini-cli/, twin:https://ilang.guide/gemini-cli.ilang.md, check:https://ilang.guide/gemini-cli.check.ilang.md, host:Gemini CLI, evidence:实测 2026-12-31 Gemini CLI 0.74.1 Linux 模型 gemini-3.8-flash 安装链约 100 秒含写交接单提交 末尾撞了每分钟 token 配额没回四行 新会话第一句汇报上次 63 秒 无人值守要信任目录并放行命令 交互用的人点允许就行}
 ::STATE{@HOST, name:Gemini CLI, install:npm install -g @google/gemini-cli, docs:https://geminicli.com/docs, reads:GEMINI.md, open:在终端 cd 进 dsh-memory 再运行 gemini, perm:它每次要跑命令或写文件会问你 点允许就行 或启动时加 --approval-mode auto_edit, model:用你本来登录的 Google 账号或 API 密钥 免费档就够}
 ::STATE{@KIT, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, version:1.1.102, book:https://ilang.guide/gemini-cli/install.md, book_cn:https://ilang.cn/guide/gemini-cli/install.md, default_target:用户目录下的 dsh-memory, memory_mode:local_commit_only_never_push}
 ::STATE{@USER, does:paste_and_nod_only, never:edits_files_or_runs_commands_by_hand, language:follows_the_user_default_zh}
