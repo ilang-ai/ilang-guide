@@ -276,7 +276,7 @@
       ],
       "evidence_level": "standard_answer",
       "evidence_date": "2026-12-31",
-      "host_version": "Gemini CLI 0.74.1（维护者 Linux 机上 headless 请求报 fetch failed，没走到安装链）",
+      "host_version": "Gemini CLI 0.74.1（维护者 Linux 机上没走到安装链：先是 headless 请求报 fetch failed，换到免费层钥匙后每天 20 次的配额被探针用光）",
       "host_verified_on": null,
       "platforms": [
         "windows",

@@ -70,7 +70,7 @@ DeepSeek Harness 货架上的官方插件在 Gemini CLI 里不装。
 ## 10 证据与版本
 
 - 证据级别：标答。2026-12-31 维护者给标答和验收尺，用户端的 AI 对照自验自修；对不上的那一行就是用户回报。
-- 宿主版本：Gemini CLI 0.74.1（维护者 Linux 机上 headless 请求报 fetch failed，没走到安装链）
+- 宿主版本：Gemini CLI 0.74.1（维护者 Linux 机上没走到安装链：先是 headless 请求报 fetch failed，换到免费层钥匙后每天 20 次的配额被探针用光）
 - 一键包版本：DeepSeekHarness v1.1.102
 - 安装书：https://ilang.guide/gemini-cli/install.md （DSH-INSTALL 1.2 改给 Gemini CLI，改动只有第一、五、六步）
 - 仓库：https://github.com/adsorgcn/DeepSeekHarness ；国内镜像：https://gitee.com/monetize/DeepSeekHarness
